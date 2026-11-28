@@ -4,174 +4,254 @@
         "answer": "NLP is the process of computer analysis of input provided in a human language and converting it into a useful form of representation.",
         "source": "lec01-introduction.pdf",
         "page_number": 2,
-        "chunk_id": 2
+        "chunk_id": 2,
+        "relevant_chunk_ids": [
+            "2"
+        ]
     },
     {
         "question": "What is the primary concern of the NLP field?",
         "answer": "The primary concern of NLP is getting computers to perform useful and interesting tasks with human languages.",
         "source": "lec01-introduction.pdf",
         "page_number": 2,
-        "chunk_id": 2
+        "chunk_id": 2,
+        "relevant_chunk_ids": [
+            "2"
+        ]
     },
     {
         "question": "What is a secondary concern of NLP?",
         "answer": "A secondary concern is helping us develop a better understanding of human language.",
         "source": "lec01-introduction.pdf",
         "page_number": 2,
-        "chunk_id": 2
+        "chunk_id": 2,
+        "relevant_chunk_ids": [
+            "2"
+        ]
     },
     {
         "question": "What are the two main forms of natural language input or output in an NLP system?",
         "answer": "Written text and speech.",
         "source": "lec01-introduction.pdf",
         "page_number": 3,
-        "chunk_id": 3
+        "chunk_id": 3,
+        "relevant_chunk_ids": [
+            "3"
+        ]
     },
     {
         "question": "What types of linguistic knowledge are needed to process written text?",
         "answer": "Lexical, syntactic, and semantic knowledge, along with discourse information and real-world knowledge.",
         "source": "lec01-introduction.pdf",
         "page_number": 3,
-        "chunk_id": 3
+        "chunk_id": 3,
+        "relevant_chunk_ids": [
+            "3"
+        ]
     },
     {
         "question": "What additional challenges arise when processing spoken language?",
         "answer": "Spoken language processing requires everything needed for written text processing, plus speech recognition and speech synthesis.",
         "source": "lec01-introduction.pdf",
         "page_number": 3,
-        "chunk_id": 3
+        "chunk_id": 3,
+        "relevant_chunk_ids": [
+            "3"
+        ]
     },
     {
         "question": "What makes an application an NLP task?",
         "answer": "An application is an NLP task when it requires knowledge about human languages.",
         "source": "lec01-introduction.pdf",
         "page_number": 4,
-        "chunk_id": 4
+        "chunk_id": 4,
+        "relevant_chunk_ids": [
+            "4"
+        ]
     },
     {
         "question": "Why is word counting considered an NLP application?",
         "answer": "Word counting is an NLP application because it requires knowing what a word is, which involves knowledge of language.",
         "source": "lec01-introduction.pdf",
         "page_number": 4,
-        "chunk_id": 4
+        "chunk_id": 4,
+        "relevant_chunk_ids": [
+            "4"
+        ]
     },
     {
         "question": "Name four major NLP tasks mentioned in the lecture.",
         "answer": "Conversational agents, machine translation, question answering, and information extraction.",
         "source": "lec01-introduction.pdf",
         "page_number": 4,
-        "chunk_id": 4
+        "chunk_id": 4,
+        "relevant_chunk_ids": [
+            "4"
+        ]
     },
     {
         "question": "What is a conversational agent?",
         "answer": "A conversational agent, or dialogue system, is a program that communicates with humans through natural language.",
         "source": "lec01-introduction.pdf",
         "page_number": 5,
-        "chunk_id": 5
+        "chunk_id": 5,
+        "relevant_chunk_ids": [
+            "5"
+        ]
     },
     {
         "question": "What are regular expressions used for in NLP?",
         "answer": "Regular expressions describe text patterns and help find strings that match those patterns.",
         "source": "lec02-1-BasicTextProcessing.pdf",
         "page_number": 3,
-        "chunk_id": 37
+        "chunk_id": 37,
+        "relevant_chunk_ids": [
+            "37"
+        ]
     },
     {
         "question": "What is text normalization?",
         "answer": "Text normalization converts text into a more convenient, standard form.",
         "source": "lec02-1-BasicTextProcessing.pdf",
         "page_number": 3,
-        "chunk_id": 37
+        "chunk_id": 37,
+        "relevant_chunk_ids": [
+            "37",
+            "54",
+            "59"
+        ]
     },
     {
         "question": "What is tokenization?",
         "answer": "Tokenization is the process of separating text into individual words or tokens.",
         "source": "lec02-1-BasicTextProcessing.pdf",
         "page_number": 3,
-        "chunk_id": 37
+        "chunk_id": 37,
+        "relevant_chunk_ids": [
+            "37",
+            "58",
+            "59"
+        ]
     },
     {
         "question": "What is the difference between lemmatization and stemming?",
         "answer": "Lemmatization finds the dictionary base form of a word, while stemming mainly removes word-final affixes.",
         "source": "lec02-1-BasicTextProcessing.pdf",
         "page_number": 35,
-        "chunk_id": 69
+        "chunk_id": 69,
+        "relevant_chunk_ids": [
+            "69"
+        ]
     },
     {
         "question": "What is subword tokenization?",
         "answer": "Subword tokenization allows tokens to represent parts of words as well as complete words.",
         "source": "lec02-1-BasicTextProcessing.pdf",
         "page_number": 38,
-        "chunk_id": 72
+        "chunk_id": 72,
+        "relevant_chunk_ids": [
+            "72"
+        ]
     },
     {
         "question": "What is a language model?",
         "answer": "A language model assigns probabilities to sequences of words and possible next words.",
         "source": "lec03-LanguageModels.pdf",
         "page_number": 10,
-        "chunk_id": 97
+        "chunk_id": 97,
+        "relevant_chunk_ids": [
+            "97"
+        ]
     },
     {
         "question": "What is an n-gram?",
         "answer": "An n-gram is a sequence of N words. A unigram has one word, a bigram has two words, and a trigram has three words.",
         "source": "lec03-LanguageModels.pdf",
         "page_number": 12,
-        "chunk_id": 99
+        "chunk_id": 99,
+        "relevant_chunk_ids": [
+            "99"
+        ]
     },
     {
         "question": "What is the Markov assumption in language models?",
         "answer": "The Markov assumption states that the probability of a word depends only on the previous word or words considered by the model.",
         "source": "lec03-LanguageModels.pdf",
         "page_number": 21,
-        "chunk_id": 108
+        "chunk_id": 108,
+        "relevant_chunk_ids": [
+            "108"
+        ]
     },
     {
         "question": "What is hallucination in large language models?",
         "answer": "Hallucination occurs when a language model generates false information that is not guaranteed to be factually correct.",
         "source": "lec10-Transformers_LLMs.pdf",
         "page_number": 39,
-        "chunk_id": 267
+        "chunk_id": 267,
+        "relevant_chunk_ids": [
+            "267"
+        ]
     },
     {
         "question": "What are transformers, and what mechanism do they use?",
         "answer": "Transformers are non-recurrent neural networks based on self-attention.",
         "source": "lec10-Transformers_LLMs.pdf",
         "page_number": 40,
-        "chunk_id": 268
+        "chunk_id": 268,
+        "relevant_chunk_ids": [
+            "268",
+            "230"
+        ]
     },
     {
         "question": "What is an embedding in NLP?",
         "answer": "An embedding represents the meaning of a word as a vector in a particular vector space.",
         "source": "lec07-VectorSemantics_Word2vec.pdf",
         "page_number": 21,
-        "chunk_id": 166
+        "chunk_id": 166,
+        "relevant_chunk_ids": [
+            "166"
+        ]
     },
     {
         "question": "What is vector semantics?",
         "answer": "Vector semantics represents the meaning of a word as a vector, a list of numbers in a multidimensional semantic space.",
         "source": "lec07-VectorSemantics_Word2vec.pdf",
         "page_number": 20,
-        "chunk_id": 165
+        "chunk_id": 165,
+        "relevant_chunk_ids": [
+            "165"
+        ]
     },
     {
         "question": "How does cosine similarity measure the similarity between two word vectors?",
         "answer": "Cosine similarity measures the cosine of the angle between two vectors. A higher cosine generally indicates greater similarity in their direction.",
         "source": "lec07-VectorSemantics_Word2vec.pdf",
         "page_number": 34,
-        "chunk_id": 179
+        "chunk_id": 179,
+        "relevant_chunk_ids": [
+            "179"
+        ]
     },
     {
         "question": "What is the main idea behind Word2vec?",
         "answer": "Word2vec trains a classifier to predict whether a word is likely to occur near a target word, then uses the learned classifier weights as word embeddings.",
         "source": "lec07-VectorSemantics_Word2vec.pdf",
         "page_number": 53,
-        "chunk_id": 198
+        "chunk_id": 198,
+        "relevant_chunk_ids": [
+            "198"
+        ]
     },
     {
         "question": "How does the Skip-gram model learn word embeddings?",
         "answer": "Skip-gram uses target-context word pairs as positive examples and randomly sampled words as negative examples, then trains a classifier to distinguish between them.",
         "source": "lec07-VectorSemantics_Word2vec.pdf",
         "page_number": 54,
-        "chunk_id": 199
+        "chunk_id": 199,
+        "relevant_chunk_ids": [
+            "199"
+        ]
     }
 ]
