@@ -1,0 +1,2154 @@
+[
+    {
+        "chunk_id": 1,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            1
+        ],
+        "text": "Natural Language Processing 1"
+    },
+    {
+        "chunk_id": 2,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            2
+        ],
+        "text": "What is Natural Language Processing? • Natural Language Processing (NLP) : The process of computer analysis of input provided in a human language (natural language), and conversion of this input into a useful form of representation. • The field of NLP is primarily concerned with getting computers to perform useful and interesting tasks with human languages. – The field of NLP is secondarily concerned with helping us come to a better understanding of human language. • The goal of NLP field is to get computers to perform useful tasks involving human language, tasks like enabling human-machine communication, improving human- human communication, or simply doing useful processing of text or speech."
+    },
+    {
+        "chunk_id": 3,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            3
+        ],
+        "text": "Forms of Natural Language • The input/output of a NLP system can be: – written text – speech • We will mostly concerned with written text in this course (not speech). • To process written text, we need: – lexical, syntactic, semantic knowledge about the language – discourse information, real world knowledge • To process spoken language, we need everything required to process written text, plus the challenges of speech recognition and speech synthesis."
+    },
+    {
+        "chunk_id": 4,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            4
+        ],
+        "text": "NLP Tasks • An application that requires the use of knowledge about human languages can be seen as a NLP task. – Word count is a NLP application since we need to know what a word is. • That’s knowledge of language. – Line or byte count is not a NLP application. • Some big NLP Tasks require a tremendous amount of knowledge of language. – Conversational agents – Machine translation – Question answering – Information extraction • ... and many more NLP tasks"
+    },
+    {
+        "chunk_id": 5,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            5
+        ],
+        "text": "NLP Tasks: Conversational agents • HAL computer in the movie ``2001: A Space Odyssey`` is an artificial agent capable of such advanced language-processing behavior as speaking and understanding English. • We call programs like HAL that converse with humans via natural language conversational agents or dialogue systems. • These kinds of applications require a tremendous amount of knowledge of language. – Speech recognition and synthesis – Knowledge of the English words involved – How groups of words clump and what the clumps mean? – Discourse"
+    },
+    {
+        "chunk_id": 6,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            6
+        ],
+        "text": "NLP Tasks: Machine translation • The goal of machine translation is to automatically translate a document from one language to another. • Translation from Stanford’s Phrasal:  • Google Translate "
+    },
+    {
+        "chunk_id": 7,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            7
+        ],
+        "text": "NLP Tasks: Machine Translation in ChatGPT Natural Language Processing 7 "
+    },
+    {
+        "chunk_id": 8,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            8
+        ],
+        "text": "NLP Tasks: Question Answering • Question answering task is to find answers for the complete questions ranging from easy to hard questions. – What does “divergent” mean? – What year was Abraham Lincoln born? – How many states were in the United States that year? – How much Chinese silk was exported to England by the end of the 18th century? – What do scientists think about the ethics of human cloning? • Some of these question, such as definition questions, or simple factoid questions like dates and locations can be easily answered. • Answering more complicated questions might require extracting information that is embedded in the text, or doing inference (drawing conclusions based on known facts), or synthesizing and summarizing information from multiple sources."
+    },
+    {
+        "chunk_id": 9,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            9
+        ],
+        "text": "NLP Tasks: Question Answering in ChatGPT Natural Language Processing 9  "
+    },
+    {
+        "chunk_id": 10,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            10
+        ],
+        "text": "NLP Tasks: Question Answering in ChatGPT Natural Language Processing 10 "
+    },
+    {
+        "chunk_id": 11,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            11
+        ],
+        "text": "Are NLP Problems Solved? Question Answering in ChatGPT Natural Language Processing 11 "
+    },
+    {
+        "chunk_id": 12,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            12
+        ],
+        "text": "• Information extraction is the extraction of events and its attributes from natural language texts.  NLP Tasks: Information Extraction"
+    },
+    {
+        "chunk_id": 13,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            13
+        ],
+        "text": "NLP Tasks: Information Extraction in ChatGPT Natural Language Processing 13 "
+    },
+    {
+        "chunk_id": 14,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            14
+        ],
+        "text": "Language Technology"
+    },
+    {
+        "chunk_id": 15,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            15
+        ],
+        "text": "• What distinguishes language processing applications from other data processing systems is their use of knowledge of language. – Some simple NLP tasks require limited knowledge of language. – Big NLP tasks such as conversational agents, machine translation systems, robust question- answering systems, require much broader and deeper knowledge of language. • Phonology – concerns how words are related to the sounds that realize them. • Morphology – concerns how words are constructed from more basic meaning units called morphemes. A morpheme is the primitive unit of meaning in a language. • Syntax – concerns how can be put together to form correct sentences and determines what structural role each word plays in the sentence and what phrases are subparts of other phrases. Knowledge in Language Processing"
+    },
+    {
+        "chunk_id": 16,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            16
+        ],
+        "text": "• Semantics – concerns what words mean and how these meaning combine in sentences to form sentence meaning. The study of context-independent meaning. • Discourse – concerns how the immediately preceding sentences affect the interpretation of the next sentence. – For example, interpreting pronouns and interpreting the temporal aspects of the information. • World Knowledge – includes general knowledge about the world. – What each language user must know about the other’s beliefs and goals. Knowledge in Language Processing"
+    },
+    {
+        "chunk_id": 17,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            17
+        ],
+        "text": "Why NLP is hard? • Natural language is extremely rich in form and structure, and very ambiguous. – How to represent meaning, – Which structures map to which meaning structures. • One input can mean many different things and Ambiguity can be at different levels. – Lexical (word level) ambiguity -- different meanings of words – Syntactic ambiguity -- different ways to parse the sentence – Interpreting partial information -- how to interpret pronouns – Contextual information -- context of the sentence may affect the meaning of that sentence. • Many input can mean the same thing. • Interaction among components of the input is not clear."
+    },
+    {
+        "chunk_id": 18,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            18
+        ],
+        "text": "Ambiguity I made her duck. • How many different interpretations does this sentence have? • What are the reasons for the ambiguity? • The categories of knowledge of language can be thought of as ambiguity resolving components. • How can each ambiguous piece be resolved? • Does speech input make the sentence even more ambiguous? – Yes – deciding word boundaries"
+    },
+    {
+        "chunk_id": 19,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            19
+        ],
+        "text": "Ambiguity (cont.) • Some interpretations of : I made her duck. 1. I cooked duck for her. 2. I cooked duck belonging to her. 3. I created a toy duck which she owns. 4. I caused her to quickly lower her head or body. 5. I used magic and turned her into a duck. • duck – morphologically and syntactically ambiguous: noun or verb. • her – syntactically ambiguous: dative or possessive. • make – semantically ambiguous: cook or create. • make – syntactically ambiguous: – Transitive – takes a direct object. => 2 – Di-transitive – takes two objects. => 5 – Takes a direct object and a verb. => 4"
+    },
+    {
+        "chunk_id": 20,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            20
+        ],
+        "text": "Ambiguity in a Turkish Sentence • Some interpretations of: Adamı gördüm. 1. I saw the man. 2. I saw my island. 3. I visited my island. 4. I bribed the man. • Morphological Ambiguity: – ada-m-ı ada+P1SG+ACC – adam-ı adam+ACC • Semantic Ambiguity: – gör to see – gör to visit – gör to bribe"
+    },
+    {
+        "chunk_id": 21,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            21
+        ],
+        "text": "Resolve Ambiguities • We will introduce models and algorithms to resolve ambiguities at different levels. • part-of-speech tagging -- Deciding whether duck is verb or noun. • word-sense disambiguation -- Deciding whether make is create or cook. • lexical disambiguation -- Resolution of part-of-speech and word-sense ambiguities are two important kinds of lexical disambiguation. • syntactic ambiguity -- her duck is an example of syntactic ambiguity, and can be addressed by probabilistic parsing."
+    },
+    {
+        "chunk_id": 22,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            22
+        ],
+        "text": "Resolve Ambiguities (cont.)"
+    },
+    {
+        "chunk_id": 23,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            23
+        ],
+        "text": "• We use certain formalisms (models) to represent the required linguistic knowledge. • State Machines -- FSAs, FSTs, HMMs • Formal Rule Systems -- Context Free Grammars, Probabilistic CFGs. • Logic-Based Formalisms -- first order predicate logic, some higher order logic. • Models of Uncertainty -- Bayesian probability theory. • Vector-space models – to represent meanings of words – word embeddings to represent meanings. Models to Represent Linguistic Knowledge"
+    },
+    {
+        "chunk_id": 24,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            24
+        ],
+        "text": "• We use algorithms to manipulate the models of linguistic knowledge to produce the desired behavior. • Most of the algorithms that we study are transducers and parsers. – These algorithms construct some structure based on their input. • Since the language is ambiguous at all levels, these algorithms are never simple processes. • Categories of most algorithms that will be used can fall into following categories. – state space search – dynamic programming Algorithms to Manipulate Linguistic Knowledge"
+    },
+    {
+        "chunk_id": 25,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            25
+        ],
+        "text": "Turing Test Computer Human Human Judge • Human Judge asks tele-typed questions to Computer and Human. • Computer’s job is to act like a human. • Human’s job is to convince Judge that he is not machine. • Computer is judged “intelligent” if it can fool the judge • Judgment of intelligence is linked to appropriate answers to questions from the system. Language and Intelligence"
+    },
+    {
+        "chunk_id": 26,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            26
+        ],
+        "text": "Words Morphological Analysis Morphologically analyzed words (another step: POS tagging) Syntactic Analysis Syntactic Structure Semantic Analysis Context-independent meaning representation Discourse Processing Final meaning representation Natural Language Understanding"
+    },
+    {
+        "chunk_id": 27,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            27
+        ],
+        "text": "• Analyzing words into their linguistic components (morphemes). • Morphemes are the smallest meaningful units of language. cars car+PLU giving give+PROG geliyordum gel+PROG+PAST+1SG - I was coming • Ambiguity: More than one alternatives flies flyVERB+AOR flyNOUN+PLU adamı adam+ACC - the man (accusative) adam+P3SG - his/her man ada+P1SG+ACC - my island (accusative) Morphological Analysis"
+    },
+    {
+        "chunk_id": 28,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            28
+        ],
+        "text": "• Relatively simple for English. But for some languages such as Turkish, it is more difficult. uygarlaştıramadıklarımızdanmışsınızcasına uygar-laş-tır-ama-dık-lar-ımız-dan-mış-sınız-casına uygar +BEC +CAUS +NEGABLE +PPART +PL +P1PL +ABL +PAST +2PL +AsIf “(behaving) as if you are among those whom we could not civilize/cause to become civilized” +BEC is “become” in English +CAUS is the causative voice marker on a verb +PPART marks a past participle form +P1PL is 1st person plural possessive marker +2PL is 2nd person plural +ABL is the ablative (from/among) case marker +AsIf is a derivational marker that forms an adverb from a finite verb form +NEGABLE is “not able” in English • Inflectional and Derivational Morphology. • Common tools: Finite-state transducers Morphological Analysis (cont.)"
+    },
+    {
+        "chunk_id": 29,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            29
+        ],
+        "text": "• Each word has a part-of-speech tag to describe its category. • Part-of-speech tag of a word is one of major word groups (or its subgroups). – open classes -- noun, verb, adjective, adverb – closed classes -- prepositions, determiners, conjunctions, pronouns, participles • POS Taggers try to find POS tags for the words. • duck is a verb or noun? (morphological analyzer cannot make decision). • A POS tagger may make that decision by looking the surrounding words. – Duck! (verb) – Duck is delicious for dinner. (noun) Part-of-Speech (POS) Tagging"
+    },
+    {
+        "chunk_id": 30,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            30
+        ],
+        "text": "• The purpose of lexical processing is to determine meanings of individual words. • Basic methods is to lookup in a database of meanings -- lexicon • We should also identify non-words such as punctuation marks. • Word-level ambiguity -- words may have several meanings, and the correct one cannot be chosen based solely on the word itself. – bank in English – yüz in Turkish • Solution -- resolve the ambiguity on the spot by POS tagging (if possible) or pass-on the ambiguity to the other levels. Lexical Processing"
+    },
+    {
+        "chunk_id": 31,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            31
+        ],
+        "text": "• Parsing -- converting a flat input sentence into a hierarchical structure that corresponds to the units of meaning in the sentence. • There are different parsing formalisms and algorithms. • Most formalisms have two main components: – grammar -- a declarative representation describing the syntactic structure of sentences in the language. – parser -- an algorithm that analyzes the input and outputs its structural representation (its parse) consistent with the grammar specification. • CFGs are in the center of many of the parsing mechanisms. But they are complemented by some additional features that make the formalism more suitable to handle natural languages. Syntactic Processing"
+    },
+    {
+        "chunk_id": 32,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            32
+        ],
+        "text": "• Assigning meanings to the structures created by syntactic analysis. • Mapping words and structures to particular domain objects in way consistent with our knowledge of the world. • Semantic can play an import role in selecting among competing syntactic analyses and discarding illogical analyses. – I robbed the bank -- bank is a river bank or a financial institution • We have to decide the formalisms which will be used in the meaning representation. Semantic Analysis"
+    },
+    {
+        "chunk_id": 33,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            33
+        ],
+        "text": "• Which knowledge representation will be used depends on the application . – Requires the choice of representational framework, as well as the specific meaning vocabulary (what are concepts and relationship between these concepts -- ontology) – Must be computationally effective. • Common representational formalisms: – first order predicate logic – conceptual dependency graphs – semantic networks – Frame-based representations – Vector-space models Knowledge Representation for NLP"
+    },
+    {
+        "chunk_id": 34,
+        "source": "lec01-introduction.pdf",
+        "page_numbers": [
+            34
+        ],
+        "text": "• Discourses are collection of coherent sentences (not arbitrary set of sentences) • Discourses have also hierarchical structures (similar to sentences) • anaphora resolution -- to resolve referring expression – Mary bought a book for Kelly. She didn’t like it. • She refers to Mary or Kelly. -- possibly Kelly • It refers to what -- book. – Mary had to lie for Kelly. She didn’t like it. • Discourse structure may depend on application. – Monologue – Dialogue – Human-Computer Interaction Discourse"
+    },
+    {
+        "chunk_id": 35,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            1
+        ],
+        "text": "Basic Text Processing • Regular Expressions • Text Normalization • Word Tokenization • Subword Tokenization"
+    },
+    {
+        "chunk_id": 36,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            2
+        ],
+        "text": "Basic Text Processing: Regular Expressions"
+    },
+    {
+        "chunk_id": 37,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            3
+        ],
+        "text": "• Regular expressions are the most important tool to describe text patterns and we can use them to specify the strings to be extracted from the text. – Regular expressions are widely used in many text preprocessing tasks. – A set of text preprocessing tasks is called as text normalization. • Normalizing text means converting it to a more convenient, standard form. Tokenization: Separating out or tokenizing words from text. – English words are often separated from each other by whitespace (not enough). • For processing tweets we’ll need to tokenize emoticons like :) or hashtags like #nlproc. Lemmatization: Task of determining that words have the same root. – Words sings, singing, sang, sung have the same root word (lemma) sing. – Words kitabım, kitaplar,... have the same root word kitap. – Stemming: a simpler version of lemmatization in which we mainly just strip suffixes from the end of the word. Sentence Segmentation: breaking up a text into individual sentences. Regular Expressions"
+    },
+    {
+        "chunk_id": 38,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            4
+        ],
+        "text": "Regular Expressions • Each Regular Expression (RE) represents a set of strings having certain pattern. – In NLP, we can use REs to find strings having certain patterns in a given text. • Regular Expressions are an algebraic way to describe formal languages. – Regular Expressions describe exactly the regular languages. • A regular expression is built up of simpler regular expressions (using defining rules). • Simple Definition for Regular Expressions over alphabet  – is a regular expression – If a , a is a regular expression – or : If E1 and E2 are regular expressions, then E1 | E2 is a regular expression – concatenation : If E1 and E2 are regular expressions, then E1E2 is a regular expression – Kleene Closure: If E is a regular expression, then E* is a regular expression – Positive Closure: If E is a regular expression, then E+ is a regular expression"
+    },
+    {
+        "chunk_id": 39,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            5
+        ],
+        "text": "• How can we search for any of following strings? – woodchuck – woodchucks – Woodchuck – Woodchucks • Python style regular expressions: – We write regular expressions in Python  r\"...\" r\"regularexpression\" • The simplest kind of regular expression is a sequence of simple characters. – The regular expression r\"b\" will match with the string “b”. – The regular expression r\"bc\" will match with the string “bc”. – The regular expression r\"woodchuck\" will match with the string “woodchuck”. – The regular expression r\"woodchucks\" will match with the string “woodchucks”. – The regular expression r\"woodchuck\" will NOT match with the string “Woodchuck”. Searching Strings with Regular Expressions (using Python style REs)"
+    },
+    {
+        "chunk_id": 40,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            6
+        ],
+        "text": "• Disjunction of Characters: The string of characters inside the braces [ ] specifies a disjunction of characters to match. • The regular expression r\"[wW]\" matches patterns containing either w or W. • Ranges in []: If there is a well-defined sequence associated with a set of characters, dash (-) in brackets can specify any one character in a range. Regular Expressions: Disjunctions disjunction of characters [] Natural Language Processing 6 Regular Expression Matches r\"[wW]oodchuck\" Woodchuck or woodchuck r\"[1234567890]\" Any digit Regular Expression Matches r\"[A-Z]\" An upper case letter r\"[a-z]\" A lower case letter r\"[0-9]\" A single digit"
+    },
+    {
+        "chunk_id": 41,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            7
+        ],
+        "text": "• Negations in []: – The square braces can also be used to specify what a single character cannot be, by use of the caret ^. – If the caret ^ is the first symbol after the open square brace [, the resulting pattern is negated. Regular Expressions: Disjunctions Negations in [] Natural Language Processing 7 Regular Expression Matches r\"[^A-Z]\" Not an upper case letter r\"[^a-z]\" Not a lower case letter r\"[^Ss]\" Neither ‘S’ nor ‘s’ r\"[^e^]\" Neither e nor ^ r\"a^b\" The pattern a^b"
+    },
+    {
+        "chunk_id": 42,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            8
+        ],
+        "text": "• If E1 and E2 are regular expressions, then E1 | E2 is a regular expression Regular Expressions: Disjunctions or (disjunction) operator | (pipe symbol) Natural Language Processing 8 Regular Expression Matches r\"woodchuck|groundhog\" woodchuck or groundhog r\"a|b|c\" a , b or c r\"[gG]roundhog|[Ww]oodchuck\" woodchuck , Woodchuck , groundhog or Groundhog"
+    },
+    {
+        "chunk_id": 43,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            9
+        ],
+        "text": "• Kleene * (closure) operator: The Kleene star means “zero or more occurrences of the immediately previous regular expression. • Kleene + (positive closure) operator: The Kleene plus means “one or more occurrences of the immediately preceding regular expression. Regular Expressions: Closure Operators Kleene * and Kleene + Natural Language Processing 9 Regular Expression Matches r\"ba*\" b, ba, baa, baaa, ... r\"ba+\" ba, baa, baaa, ..."
+    },
+    {
+        "chunk_id": 44,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            10
+        ],
+        "text": "• {m,n} causes the resulting RE to match from m to n repetitions of the preceding RE. • {m} specifies that exactly m copies of the previous RE should be matched • The question mark ? marks optionality of the previous expression. • A wildcard expression dot . matches any single character (except a carriage return). Regular Expressions: {} . ? Natural Language Processing 10 Regular Expression Matches r\"woodchucks?\" woodchuck or woodchucks r\"colou?r\" color or colour r\"b{2,3}\" bb, bbb Regular Expression Matches r\"beg.n\" begin, begun, begxn, ... r\"a.*b\" any string starts with a and ends with b"
+    },
+    {
+        "chunk_id": 45,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            11
+        ],
+        "text": "• Anchors are special characters that anchor regular expressions to particular places in a string. • The caret ^ matches the start of a string. – The regular expression ^The matches the word The only at the start of a string. • The dollar sign $ matches the end of a line. Regular Expressions: Anchors ^ $ Natural Language Processing 11 Regular Expression Matches r\".$\" any character at the end of a string r\"\\.$\" dot character at the end of a string r\"^[A-Z]\" any uppercase character at the beginning of a string r\"^The dog\\.$\" a string that contains only the phrase The dog."
+    },
+    {
+        "chunk_id": 46,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            12
+        ],
+        "text": "• The order precedence of RE operator precedence, from highest precedence to lowest precedence is as follows – Parenthesis () – Counters * + ? {} – Sequences and anchors ^ $ – Disjunction | • The regular expression the* matches theeeee but not thethe Regular Expressions: Precedence of Operators"
+    },
+    {
+        "chunk_id": 47,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            13
+        ],
+        "text": "• Aliases for common sets of characters Regular Expressions: backslashed characters Natural Language Processing 13 RE Expansion Match \\d [0-9] any digit \\D [^0-9] any non-digit \\w [a-zA-Z0-9_] any word character \\W [^a-zA-Z0-9_] any non-word character \\s [ \\t\\n\\r\\f] any whitespace character \\S [^ \\t\\n\\r\\f] any non-whitespace character"
+    },
+    {
+        "chunk_id": 48,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            14
+        ],
+        "text": "• Special characters need to be backslashed. Regular Expressions: backslashed characters Natural Language Processing 14 RE Match \\b a word boundary: A word boundary is the position between a word character (\\w) and a non-word character (\\W). \\B a non-word boundary: This is the opposite of \\b, and it matches any position that is not a word boundary. \\n a newline character \\t a tab character escaping other special characters: We can escape almost any special character (like *, +, ?, (, ), {, }, [, ], |, ^, $, ., and \\\\) by preceding it with a backslash (\\). \\. \\+ \\* \\\\ \\? \\( \\) \\[ \\] \\| \\^ \\$"
+    },
+    {
+        "chunk_id": 49,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            15
+        ],
+        "text": "• We want to write a RE to find cases of the English article the – We can use findall method in re library for tokenization. import re sentence = \"The book and the other book are not theology books. We breathe the air.\" re.findall(r\"the\",sentence) ['the', 'the', 'the', 'the', 'the'] The book and the other book are not theology books. We breathe the air. re.findall(r\"[tT]he\",sentence) ['The', 'the', 'the', 'the', 'the', 'the'] The book and the other book are not theology books. We breathe the air. re.findall(r\"[tT]he\\b\",sentence) ['The', 'the', 'the', 'the'] The book and the other book are not theology books. We breathe the air. re.findall(r\"\\b[tT]he\",sentence) ['The', 'the', 'the', 'the'] The book and the other book are not theology books. We breathe the air. re.findall(r\"\\b[tT]he\\b\",sentence) ['The', 'the', 'the'] The book and the other book are not theology books. We breathe the air. Regular Expressions: Example"
+    },
+    {
+        "chunk_id": 50,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            16
+        ],
+        "text": "• Any regular expression can be realized as a finite state automaton (FSA) • There are two kinds of FSAs – Deterministic Finite State Automatons (DFAs) – Non-deterministic Finite State Automatons (NFAs) • Any NFA can be converted into a corresponding DFA. • A DFA (and a regular expression) represents a regular language. Regular Expressions Finite Automata Regular Languages Regular Expressions & FSAs"
+    },
+    {
+        "chunk_id": 51,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            17
+        ],
+        "text": "• A regular language: The strings whose second characters from the right end are 1. • Regular Expression for this regular language: (0|1)*1(0|1) • A DFA for this language : Regular Expressions: A DFA and A NFA"
+    },
+    {
+        "chunk_id": 52,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            18
+        ],
+        "text": "• FSA is Q x x q0 x F x  • Q: a finite set of N states q0, q1, ... qN • : a finite input alphabet of symbols • q0: the start state • F: the set of final states • (q,i): transition function – DFA : There is exactly one arc leaving a state q with a symbol a. There is no arc with the empty string. Formal Definition of Finite-State Automaton"
+    },
+    {
+        "chunk_id": 53,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            19
+        ],
+        "text": "Basic Text Processing: Text Normalization"
+    },
+    {
+        "chunk_id": 54,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            20
+        ],
+        "text": "• Almost every natural language processing task needs to do text normalization. • Three tasks are commonly applied as part of any normalization process: 1. Segmenting/tokenizing words from the text 2. Normalizing word formats 3. Segmenting sentences in the text. Text Normalization"
+    },
+    {
+        "chunk_id": 55,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            21
+        ],
+        "text": "• Before processing words, we need to decide what counts as a word. • How many words are in the following sentence? He stepped out into the hall, was delighted to encounter a water brother. – If we do NOT count punctuations as words 13 words – If we count punctuations as words 15 words • Punctuations can be useful to identify boundaries of things and some aspects of meaning. • Are capitalized tokens and uncapitalized tokens the same word? – The and the big possibly – US and us may be not (US: united states of America) Words"
+    },
+    {
+        "chunk_id": 56,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            22
+        ],
+        "text": "• Are the inflected forms like cat and cats the same word? • They have the same lemma cat, but they have different wordforms. • A lemma is a set of lexical forms having the same stem, the same major part-of- speech, and the same word sense. • The wordform is the full inflected or derived form of the word. – For morphologically complex languages, we often need to deal with lemmatization. – For many tasks in English, however, wordforms are sufficient. Words"
+    },
+    {
+        "chunk_id": 57,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            23
+        ],
+        "text": "• A type is a distinct Word in a corpus. • V: Vocabulary is the set of types. – |V| is the size of the vocabulary. • Each word in a corpus is a token. – N is the number of tokens in the corpus. Words: How many words are there in English? Natural Language Processing 23 Corpus # of Tokens = N # of Types = |V| Shakespeare 884,000 31 thousand Switchboard phone conversations 2.4 million 20 thousand Brown corpus 1 million 38 thousand Google N-grams 1 trillion 13 million"
+    },
+    {
+        "chunk_id": 58,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            24
+        ],
+        "text": "Tokenization • Word Tokenization Machine Learning"
+    },
+    {
+        "chunk_id": 59,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            25
+        ],
+        "text": "• Tokenization is the task of segmenting the text into words. • Normalization is the task of putting words in a standard format. • We can use regular expressions to segment the text into words for tokenization task. – Since tokenization needs to be run before any other language processing, it is important for it to be very fast. – The method for tokenization/normalization is to use deterministic algorithms based on regular expressions compiled into very efficient finite state automata. Word Tokenization and Normalization"
+    },
+    {
+        "chunk_id": 60,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            26
+        ],
+        "text": "• Normally we want to break off punctuations as separate tokens, but sometimes we want to keep them in words internally. • Punctuations as separate tokens: He ate apple, orange and banana. • Punctuations kept internally: – m.p.h. Ph.D. AT&T Prices: $43.55 Dates: 27/09/2019 – URLs: http://www.hacettepe.edu.tr Twitter hashtags: #nlproc • A tokenizer can also expand clitic contractions that are marked by apostrophes. – what're to two tokens what are – we're to two tokens we are • Tokenization algorithms may also tokenize multiword expressions like New York or rock 'n' roll as a single token. Tokenization"
+    },
+    {
+        "chunk_id": 61,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            27
+        ],
+        "text": "• We can use methods in re or nltk library for tokenization. – We can use findall method in re library for tokenization. – We can use word_tokenize or regexp_tokenize methods in nltk library for tokenization. • Token patterns are described with regular expressions. re.findall(pattern,string) – Returns all non-overlapping matches of pattern in string, as a list of strings or tuples. – The string is scanned left-to-right, and matches are returned in the order found. – The result depends on the number of capturing groups in the pattern. • If there are no groups, return a list of strings matching the whole pattern. • If there is exactly one group, return a list of strings matching that group. • If multiple groups are present, return a list of tuples of strings matching the groups. nltk.regexp_tokenize(string,pattern) nltk.word_tokenize(string) – nltk.word_tokenize may require to download some library. • nltk.download('punkt_tab') Tokenization in Python"
+    },
+    {
+        "chunk_id": 62,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            28
+        ],
+        "text": "• In regular expressions, parentheses are used for two main purposes: 1. Grouping: Parentheses (...) are used to group parts of the pattern together. 2. Non-Grouping: Parentheses (?:...) are used to create non-capturing groups. • This group is still used to group parts of the pattern together (like regular parentheses), but it does not create a capturing group. str = \"the evening shows start at 7:00pm and 10:15pm. the morning show at 9:00.\" # Parentheses identify a group within the pattern matches = re.findall(r\"(\\d\\d?:\\d\\d)(am|pm)?\", str) [('7:00', 'pm'), ('10:15', 'pm'), ('9:00', ‘’)] matches = re.findall(r\"(?:\\d\\d?:\\d\\d)(am|pm)?\", str) ['pm', 'pm', ‘’] matches = re.findall(r\"(\\d\\d?:\\d\\d)(?:am|pm)?\", str) ['7:00', '10:15', '9:00’] matches = re.findall(r\"(?:\\d\\d?:\\d\\d)(?:am|pm)?\", str) ['7:00pm', '10:15pm', '9:00'] Tokenization in Python"
+    },
+    {
+        "chunk_id": 63,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            29
+        ],
+        "text": "import nltk import re sentence = 'That U.S.A. poster-print costs $12.40...' nltk.word_tokenize(sentence)  ['That', 'U.S.A.', 'poster-print', 'costs', '$', '12.40', '...’] pattern = r\"\\w+\" # tokens are any non-empty sequence of word characters nltk.regexp_tokenize(sentence,pattern) # or findall of re re.findall(pattern,sentence) ['That', 'U', 'S', 'A', 'poster', 'print', 'costs', '12', '40'] pattern = r\"\\S+\" # tokens are white space separated nltk.regexp_tokenize(sentence,pattern)  ['That', 'U.S.A.', 'poster-print', 'costs', '$12.40...’] pattern = r\"\"\"(?x) # multiline and set verbose for regular expressions (?:[A-Z]\\.)+ # abbreviations | \\w+(?:-\\w+)* # words with optional internal hyphens | \\$?\\d+(?:\\.\\d+)?%? # currency, percentages, e.g. $12.40, 45% | \\.\\.\\. # ellipsis (three dots) | [][.,;\\\"\\'?():_-] # other single character tokens \"\"\" nltk.regexp_tokenize(sentence,pattern) ['That', 'U.S.A.', 'poster-print', 'costs', '$', '12.40', '...'] Tokenization in Python"
+    },
+    {
+        "chunk_id": 64,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            30
+        ],
+        "text": "• French: – L'ensemble to two words un ensemble • German noun compounds are not segmented: – Lebensversicherungsgesellschaftsangestellter – German tokenizer needs compound splitter. • Chinese and Japanese no spaces between words: – 莎拉波娃现在居住在美国东南部的佛罗里达。 – 莎拉波娃现在居住在 美国东南部 的 佛罗里达 – Sharapova now lives in US southeastern Florida Tokenization: Language Issues"
+    },
+    {
+        "chunk_id": 65,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            31
+        ],
+        "text": "• Word tokenization is also called Word Segmentation • Chinese words are composed of characters – Characters are generally 1 syllable and 1 morpheme. – Average word is 2.4 characters long. • Standard baseline segmentation algorithm: Maximum Matching Given a wordlist of Chinese, and a string. 1. Start a pointer at the beginning of the string 2. Find the longest word in dictionary that matches the string starting at pointer 3. Move the pointer over the word in string 4. Go to 2 Word Tokenization in Chinese"
+    },
+    {
+        "chunk_id": 66,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            32
+        ],
+        "text": "• Thecatinthehat the cat in the hat • Thetabledownthere the table down there theta bled own there – Doesn’t generally work in English! • But works well in Chinese – 莎拉波娃现在居住在美国东南部的佛罗里达。 – 莎拉波娃现在居住在美国东南部 的佛罗里达 • Modern probabilistic segmentation algorithms even better Max-match segmentation"
+    },
+    {
+        "chunk_id": 67,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            33
+        ],
+        "text": "• Tokens can also be normalized, in which a single normalized form is chosen for words with multiple forms like USA and US. – This standardization may be valuable, despite the spelling information that is lost in the normalization process. – For information retrieval, we want a query for US to match a document that has USA. • Case folding is another kind of normalization: Reduce all letters to lower case. – For most applications (information retrieval), case folding is helpful. – For some NLP applications (MT, information extraction) cases can be helpful. • US versus us are important Text Normalization"
+    },
+    {
+        "chunk_id": 68,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            34
+        ],
+        "text": "• Lemmatization is the task of determining that two words have the same root, despite their surface differences. – am, are, is be – car, cars, car's, cars' car • Lemmatization: have to find correct dictionary headword form of the Word. • The most sophisticated methods for lemmatization involve complete morphological parsing of the word. • Morphology is the study of the way words are built up from smaller meaning-bearing units called morphemes. • Two broad classes of morphemes can be distinguished: – Stems : the central morpheme of the word, supplying the main meaning – Affixes : adding “additional” meanings of various kinds. Lemmatization"
+    },
+    {
+        "chunk_id": 69,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            35
+        ],
+        "text": "• Lemmatization algorithms can be complex. • For this reason we sometimes make use of a simpler but cruder method, which mainly consists of chopping off word-final affixes. • This naive version of morphological analysis is called stemming. • One of the most widely used stemming algorithms is Porter Stemmer. – The algorithm is based on series of rewrite rules run in series, in which the output of each pass is fed as input to the next pass. – Some rules are: • ATIONAL ATE (e.g., relational relate) • ING if stem contains vowel (e.g., motoring motor) • SSES SS (e.g., grasses grass) Lemmatization"
+    },
+    {
+        "chunk_id": 70,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            36
+        ],
+        "text": "• Sentence segmentation is another important step in text processing. • The most useful cues for segmenting a text into sentences are punctuation, like periods, question marks, exclamation points. • Question marks and exclamation points are relatively unambiguous markers of sentence boundaries. • Periods, on the other hand, are more ambiguous. – Abbreviations like Inc. or Dr. – Numbers like .02% or 4.3 • Build a binary classifier – Looks at a “.” – Decides EndOfSentence/NotEndOfSentence – Classifiers: hand-written rules, regular expressions, or machine-learning Sentence Segmentation"
+    },
+    {
+        "chunk_id": 71,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            37
+        ],
+        "text": "Tokenization • Subword Tokenization Machine Learning"
+    },
+    {
+        "chunk_id": 72,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            38
+        ],
+        "text": "• Another option for text tokenization Subword Tokenization – Instead of white-space word segmentation, use single-character segmentation – Use the data (training corpus) to tell us how to tokenize. • In Subword Tokenization, tokens can be parts of words as well as whole words. • To deal with this unknown word problem, modern tokenizers (used by Large Language Models) automatically induce sets of tokens that include tokens smaller than words, called subwords. – Subwords can be arbitrary substrings, or they can be meaning-bearing units like the morphemes -est or -er. – In modern tokenization schemes, most tokens are words, but some tokens are frequently occurring morphemes or other subwords like -er. – Every unseen word like lower can thus be represented by some sequence of known subword units, such as low and er, or even as a sequence of individual letters if necessary. Subword Tokenization"
+    },
+    {
+        "chunk_id": 73,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            39
+        ],
+        "text": "• Two common algorithms for subword tokenization: – Byte-Pair Encoding (BPE) tokenization (Sennrich et al., 2016) – Unigram Language Modeling (ULM) tokenization (Kudo, 2018) • sometimes ULM tokenization is confusingly called as \"SentencePiece\" since it is the library it's in SentencePiece library. • All algorithms have 2 parts: – A token learner that takes a raw training corpus and induces a vocabulary (a set of tokens). – A token segmenter that takes a raw test sentence and tokenizes it according to that vocabulary Subword Tokenization"
+    },
+    {
+        "chunk_id": 74,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            40
+        ],
+        "text": "• Let vocabulary be the set of all individual characters = {A, B, C, D,..., a, b, c, d....} • Repeat: – Choose the two symbols that are most frequently adjacent in the training corpus (say 'A', 'B') – Add a new merged symbol 'AB' to the vocabulary – Replace every adjacent 'A' 'B' in the corpus with 'AB’. • Until k merges have been done. Byte-Pair Encoding (BPE) - Token Learner"
+    },
+    {
+        "chunk_id": 75,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            41
+        ],
+        "text": "Byte-Pair Encoding (BPE) - Token Learner"
+    },
+    {
+        "chunk_id": 76,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            42
+        ],
+        "text": "• Most subword algorithms are run inside space-separated tokens. • So, we commonly first explicitly mark the spaces between words with a special word- seperator-symbol ‘⌴'. • Next, separate into letters (characters). • Tiny Corpus: \"set new new renew reset renew\" set⌴new⌴new⌴renew⌴reset⌴renew Byte-Pair Encoding (BPE) - Token Learner: Example"
+    },
+    {
+        "chunk_id": 77,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            43
+        ],
+        "text": "• First, we break up the corpus into words, with leading whitespace, together with their counts; no merges will be allowed to go beyond these word boundaries. corpus vocabulary 2 ⌴n e w ⌴e n r s t w 2 ⌴r e n e w 1 s e t 1 ⌴r e s e t • Merge n e to ne (most frequent pair which occurs 4 times) corpus vocabulary 2 ⌴ne w ⌴e n r s t w ne 2 ⌴r e ne w 1 s e t 1 ⌴r e s e t Byte-Pair Encoding (BPE) - Token Learner: Example"
+    },
+    {
+        "chunk_id": 78,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            44
+        ],
+        "text": "• Merge ne w to new (most frequent pair which occurs 4 times) corpus vocabulary 2 ⌴new ⌴e n r s t w ne new 2 ⌴r e new 1 s e t 1 ⌴r e s e t • Merge ⌴r to ⌴r (most frequent pair which occurs 3 times) corpus vocabulary 2 ⌴new ⌴e n r s t w ne new ⌴r 2 ⌴r e new 1 s e t 1 ⌴r e s e t Byte-Pair Encoding (BPE) - Token Learner: Example"
+    },
+    {
+        "chunk_id": 79,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            45
+        ],
+        "text": "• Merge ⌴r e to ⌴re (most frequent pair which occurs 3 times) corpus vocabulary 2 ⌴new ⌴e n r s t w ne new ⌴r ⌴re 2 ⌴re new 1 s e t 1 ⌴re s e t • Next merges: (pairs ocur 2 times) merges vocabulary ⌴new ⌴e n r s t w ne new ⌴r ⌴re ⌴new ⌴re new ⌴e n r s t w ne new ⌴r ⌴re ⌴new ⌴renew s e ⌴e n r s t w ne new ⌴r ⌴re ⌴new ⌴renew se se t ⌴e n r s t w ne new ⌴r ⌴re ⌴new ⌴renew se set Byte-Pair Encoding (BPE) - Token Learner: Example"
+    },
+    {
+        "chunk_id": 80,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            46
+        ],
+        "text": "• Merge ⌴r e to ⌴re (most frequent pair which occurs 3 times) corpus vocabulary 2 ⌴new ⌴e n r s t w ne new ⌴r ⌴re 2 ⌴re new 1 s e t 1 ⌴re s e t • Next merges: (pairs occur 2 times) corpus vocabulary 2 ⌴new ⌴e n r s t w ne new ⌴r ⌴re ⌴new ⌴renew se set 2 ⌴renew 1 set 1 ⌴re set Byte-Pair Encoding (BPE) - Token Learner: Example"
+    },
+    {
+        "chunk_id": 81,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            47
+        ],
+        "text": "• On the test data, run each merge learned from the training data: – Greedily – In the order we learned them • Learned vocabulary ⌴e n r s t w ne new ⌴r ⌴re ⌴new ⌴renew se set Merges: 1 2 3 4 5 6 7 8 • So: merge every n e to ne, then merge ne w to new etc. • Result: – Test set \" newer\" \"⌴n e w e r\" would be tokenized as \"⌴new e r\" – Test set \" replay\" \"⌴r e p l a y\" would be tokenized as \"⌴re p l a y\" Byte-Pair Encoding (BPE) - Token Segmenter"
+    },
+    {
+        "chunk_id": 82,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            48
+        ],
+        "text": "• Usually include frequent words as tokens • And frequent subwords – Which are often morphemes like -est or –er • A morpheme is the smallest meaning-bearing unit of a language – unlikeliest has 3 morphemes un-, likely, and -est Properties of Byte-Pair Encoding Tokens"
+    },
+    {
+        "chunk_id": 83,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            49
+        ],
+        "text": "• We assumed that BPE algorithm takes a list of characters as the initial vocabulary. • In real applications, BPE runs on the individual bytes of UTF-8-encoded text. – ie. BPE starts with an initial vocabulary with 256 tokens (256 possible values of a byte) – No unknown tokens. – In real applications, BPE runs on huge Unicode corpora to learn a vocabulary with size 50000 to 20000. • UTF-8 is a variable length encoding. In UTF-8, characters can be 1,2,3 or 4 bytes. – Python uses Unicode to represent strings. Each string is a sequence of Unicode code points. – Unicode code points can map UTF-8 encoding as follows. Byte-Pair Encoding (BPE) in Practice UTF-8 (Unicode Transformation Format 8)"
+    },
+    {
+        "chunk_id": 84,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            50
+        ],
+        "text": "• The BPE tokenizer used in OpenAI GPT4o has 200K tokens, which is a comparatively large number. – We can use Tiktokenizer visualizer (https://tiktokenizer.vercel.app/) to see the number of tokens in a given sentence. – Visualize the sentence: \"We can use a visualizer to see the tokens in a given sentence.\" Token count: 15 Tokens: 2167, 665, 1199, 261, 11256, 4492, 316, 1921, 290, 20290, 306, 261, 4335, 21872, 13 – The visualization shows colors to separate out words, but the true output of the tokenizer is simply a sequence of unique token ids. Byte-Pair Encoding (BPE) in Practice Visualizing GPT4o tokens"
+    },
+    {
+        "chunk_id": 85,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            51
+        ],
+        "text": "One word and 8 emojis are represented by 13 tokens. Tokens: 2585, 105199, 116548, 65941, 138021, 97375, 112808, 117, 96606, 62160, 4103, 104, 102 Tokens: 976, 9800, 376, 1669, 326, 9800, 376, 8513 Tokens: 64, 9800, 376, 1669, 261, 9800, 376, 8513, 261, 32840, 1669 Byte-Pair Encoding (BPE) in Practice Visualizing GPT4o tokens"
+    },
+    {
+        "chunk_id": 86,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            52
+        ],
+        "text": "• Even though BPE tokenizers use multilingual LLM training data, the data is still vastly dominated by English – Most BPE tokens used for English, leaving less for other languages. – Words in other languages are often split up. • Tokens: 2066, 85578, 290, 21689, 22936, 13, 1679, 673, 813, 25920, 13 • 11 tokens. All 9 English words are seperate tokens. • Tokens: 46, 194313, 342, 168200, 3743, 260, 6637, 3842, 612, 13, 532, 24931, 159564, 361, 49052, 10191, 13 • 17 tokens. 7 Turkish words are represented by 15 tokens. Byte-Pair Encoding (BPE) in Practice Tokenizing across languages"
+    },
+    {
+        "chunk_id": 87,
+        "source": "lec02-1-BasicTextProcessing.pdf",
+        "page_numbers": [
+            53
+        ],
+        "text": "Word Tokenization – The regular expression language is a powerful tool for pattern-matching. – Word tokenization and normalization are generally done by cascades of simple regular expression substitutions or finite automata. Subword Tokenization – Words and morphemes are useful units of representation, but difficult to define formally. – Unicode is a system for representing characters in the many scripts used to write the languages of the world. – Each character is represented internally with a unique id called a code point, and can be encoded in a file via encoding methods like UTF-8, which is a variable-length encoding. – Byte-Pair Encoding (BPE) is the standard way to induce tokens in a data driven way. It is the first step in most large language models. – BPE tokens are often roughly word or morpheme-sized, although they can be as small as single characters. Summary"
+    },
+    {
+        "chunk_id": 88,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            1
+        ],
+        "text": "N-gram Language Models"
+    },
+    {
+        "chunk_id": 89,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            2
+        ],
+        "text": "Statistical Language Processing • In the solution of many problems in the natural language processing, statistical language processing techniques can be also used. – optical character recognition – spelling correction – speech recognition – machine translation – part of speech tagging – parsing • Statistical techniques – can be used to disambiguate the input. – be used to select the most probable solution. • Statistical techniques depend on the probability theory. • To able to use statistical techniques, we will need corpora to collect statistics. – Corpora should be big enough to capture the required knowledge. • Language Model is the most important statistical language processing approach."
+    },
+    {
+        "chunk_id": 90,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            3
+        ],
+        "text": "Machine Learning 3 Basic Probability"
+    },
+    {
+        "chunk_id": 91,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            4
+        ],
+        "text": "• Probability Theory: predicting how likely it is that something will happen. • Probabilities: numbers between 0 and 1. • Probability Function: – P(A) means that how likely the event A happens. – P(A) is a number between 0 and 1 – P(A)=1 => a certain event – P(A)=0 => an impossible event • Example: a coin is tossed three times. What is the probability of 3 heads? – 1/8 – uniform distribution Basic Probability"
+    },
+    {
+        "chunk_id": 92,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            5
+        ],
+        "text": "• There is a sample space and the subsets of this sample space describe the events. • is a sample space. – is the certain event – the empty set is the impossible event. P(A) is between 0 and 1 P() = 1 Probability Spaces"
+    },
+    {
+        "chunk_id": 93,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            6
+        ],
+        "text": "• Unconditional Probability or Prior Probability – P(A) – the probability of the event A does not depend on other events. • Conditional Probability -- Posterior Probability -- Likelihood – P(A|B) – this is read as the probability of A given that we know B. Example: – P(put) is the probability of to see the word put in a text – P(on|put) is the probability of to see the word on after seeing the word put. • Joint Probability – P(AB) or P(A,B) – the probability of the events A and B occur together Unconditional and Conditional Probability"
+    },
+    {
+        "chunk_id": 94,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            7
+        ],
+        "text": "P(A|B) = P(AB) / P(B) P(B|A) = P(AB) / P(A) Unconditional and Conditional Probability"
+    },
+    {
+        "chunk_id": 95,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            8
+        ],
+        "text": "• Bayes’ theorem is used to calculate P(A|B) from given P(B|A). • We know that: P(AB) = P(A|B) P(B) P(AB) = P(B|A) P(A) • So, we will have: Bayes’ Theorem Natural Language Processing 8 PAB= PBAP(A) PB PBA= PABP(B) PA"
+    },
+    {
+        "chunk_id": 96,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            9
+        ],
+        "text": "Machine Learning 9 Language Model"
+    },
+    {
+        "chunk_id": 97,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            10
+        ],
+        "text": "• Models that assign probabilities to sequences of words are called language models (LMs). – A LM assigns a probability to each potential next word by giving a probability distribution over possible next words. – A LM assigns a probability to a whole sentence (sequences of words) • The simplest language model that assigns probabilities to sequences of words is n-gram language model. – Another LM paradigm is Large Language Models (LLMs) Language Model"
+    },
+    {
+        "chunk_id": 98,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            11
+        ],
+        "text": "• Language models can be used to assign a probability to a sentence (or a sequence of words ) in many NLP tasks. – In many NLP applications, we can use the probability as a way to choose a better sentence or word over a less-appropriate one. • Machine Translation: – P(high winds tonight) > P(large winds tonight) • Spell Correction: – Thek office is about ten minutes from here – P(The office is) > P(Then office is) • Speech Recognition: – P(I saw a van) >> P(eyes awe of an) • Summarization, question-answering, ... Language Models"
+    },
+    {
+        "chunk_id": 99,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            12
+        ],
+        "text": "• An n-gram is a sequence of N words: – A 1-gram (unigram) is a single word sequence of words like “please” or “ turn”. – A 2-gram (bigram) is a two-word sequence of words like “please turn”, “turn your”, or ”your homework”. – A 3-gram (trigram) is a three-word sequence of words like “please turn your”, or “turn your homework”. • We can use n-gram language models to estimate the probability of the last word of an n-gram given the previous words, and also to assign probabilities to entire word sequences. – Unigram: P(please) is the probability of the word \"please\" – Bigram: P(turn|please) is the probability of \"turn\" following \"please\" – Trigram: P(your|please turn) is the probability of \"your\" following \"please turn\" N-gram Language Model"
+    },
+    {
+        "chunk_id": 100,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            13
+        ],
+        "text": "• Our goal is to compute the probability of a sentence (or a sequence of words) – Word sequence W (= w1,w2,...,wn): P(W) = P(w1,w2,...,wn) • Or, our goal is to find the probability of an upcoming word?: – P(w5|w1,w2,w3,w4) or P(wn|w1,...,wn-1) • A model that computes either of these: P(W) = P(w1,w2,...,wn) or P(wn|w1,w2...wn-1) is called a language model. Language Models"
+    },
+    {
+        "chunk_id": 101,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            14
+        ],
+        "text": "• How can we compute probabilities of entire word sequences like w1,w2,...,wn? – The probability of the word sequence w1,w2,...,wn is P(w1,w2,...,wn). • We can use the chain rule of the probability to decompose this probability: P(w1:n) = P(w1) P(w2|w1) P(w3|w1:2) ... P(wn|w1:n-1) = P(w1) P(w2|w1) P(w3|w1 w2) ... P(wn|w1 ... wn-1) = Example: P(the man from jupiter) = P(the) P(man|the) P(from|the man) P(jupiter|the man from) Chain Rule of Probability Natural Language Processing 14 ෑ k=1 n Pwkw1:n−1)"
+    },
+    {
+        "chunk_id": 102,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            15
+        ],
+        "text": "• The chain rule shows the link between computing the joint probability of a sequence and computing the conditional probability of a word given previous words. • Definition of Conditional Probabilities: P(B|A) = P(A,B) / P(A) P(A,B) = P(A) P(B|A) • Chain Rule for computing joint probability of events using their conditional probabilities: P(A,B,C,D) = P(A) P(B|A) P(C|A,B) P(D|A,B,C) P(x1,x2,,xn) = P(x1) P(x2|x1) P(x3 |x1,x2) ... P(xn|x1,...,xn-1) in general • Chain Rule for computing the probability of a sequence of words: P(w1 ... wn) = P(w1) P(w2|w1) P(w3|w1w2) ... P(wn|w1...wn-1) Chain Rule of Probability and Conditional Probabilities"
+    },
+    {
+        "chunk_id": 103,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            16
+        ],
+        "text": "• To compute the exact probability of a word given a long sequence of preceding words is difficult (sometimes impossible). • We are trying to compute P(wn|w1...wn-1) which is the probability of seeing wn after seeing w1 n-1 . • We may try to compute P(wn|w1...wn-1) exactly as follows: P(wn|w1...wn-1) = count(w1...wn-1wn) / count(w1...wn-1) • Too many possible sentences and we may never see enough data for estimating these probability values. • So, we need to compute P(wn|w1...wn-1) approximately. Computing Conditional Probabilities"
+    },
+    {
+        "chunk_id": 104,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            17
+        ],
+        "text": "• The intuition of the n-gram model (simplifying assumption): – instead of computing the probability of a word given its entire history, we can approximate the history by just the last few words. P(wn|w1...wn-1) ≈P(wn) unigram P(wn|w1...wn-1) ≈P(wn|wn-1) bigram P(wn|w1...wn-1) ≈P(wn|wn-1wn-2) trigram P(wn|w1...wn-1) ≈P(wn|wn-1wn-2wn-3) 4-gram P(wn|w1...wn-1) ≈P(wn|wn-1wn-2wn-3wn-4) 5-gram • In general, N-Gram which approximates the history by N-1 words is P(wn|w1...wn-1) ≈P(wn|wn−N+1 n−1 ) N-Grams"
+    },
+    {
+        "chunk_id": 105,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            18
+        ],
+        "text": "N-Grams computing probabilities of word sequences Natural Language Processing 18 Unigrams: Bigrams: Trigrams: 4-grams: Pw1:n≈ෑ k=1 n Pwk Pw1:n≈ෑ k=1 n Pwkwk−1) Pw1:n≈ෑ k=1 n Pwkwk−1wk−2) Pw1:n≈ෑ k=1 n Pwkwk−1wk−2wk−3)"
+    },
+    {
+        "chunk_id": 106,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            19
+        ],
+        "text": "Unigram P(<s> the man from jupiter came </s>)  P(the) P(man) P(from) P(jupiter) P(came) Bigram P(<s> the man from jupiter came </s>)  P(the|<s>) P(man|the) P(from|man) P(jupiter|from) P(came|jupiter) P(</s>|came) Trigram P(<s> the man from jupiter came </s>)  P(the|<s> <s>) P(man|<s> the) P(from|the man) P(jupiter|man from) P(came|from jupiter) P(</s>|jupiter came) P(</s>|came </s>) N-Grams computing probabilities of word sequences (Sentences)"
+    },
+    {
+        "chunk_id": 107,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            20
+        ],
+        "text": "• In general, a n-gram model is an insufficient model of a language because languages have long-distance dependencies. – “The computer(s) which I had just put into the machine room is (are) crashing.” – But we can still effectively use N-Gram models to represent languages. • Which N-Gram should be used as a language model? – Bigger N, the model will be more accurate. • But we may not get good estimates for N-Gram probabilities. • The N-Gram tables will be more sparse. – Smaller N, the model will be less accurate. • But we may get better estimates for N-Gram probabilities. • The N-Gram table will be less sparse. – In reality, we do not use higher than Trigram (not more than Bigram). – How big are N-Gram tables with 10,000 words? • Unigram -- 10,000 • Bigram – 10,000*10,000 = 100,000,000 • Trigram – 10,000*10,000*10,000 = 1,000,000,000,000 N-gram models"
+    },
+    {
+        "chunk_id": 108,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            21
+        ],
+        "text": "• The assumption that the probability of a word depends only on the previous word(s) is called Markov assumption. • Markov models are the class of probabilistic models that assume that we can predict the probability of some future unit without looking too far into the past. • A bigram is called a first-order Markov model (because it looks one token into the past); • A trigram is called a second-order Markov model; • In general a N-Gram is called a N-1 order Markov model. N-Grams and Markov Models"
+    },
+    {
+        "chunk_id": 109,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            22
+        ],
+        "text": "Machine Learning 22 Estimating N-Gram Probabilities"
+    },
+    {
+        "chunk_id": 110,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            23
+        ],
+        "text": "• Estimating n-gram probabilities is called maximum likelihood estimation (or MLE). • We get the MLE estimate for the parameters of an n-gram model by getting counts from a corpus, and normalizing the counts so that they lie between 0 and 1. • Estimating bigram probabilities: Pwnwn−1= C(wn−1wn) σwC(wn−1w) = C(wn−1wn) C(wn−1) • Estimating N-Gram probabilities Pwnwn−N+1:n−1= C(wn−N+1:n−1wn) C(wn−N+1:n−1) Estimating N-Gram Probabilities Natural Language Processing 23 where C is the count of that pattern in the corpus"
+    },
+    {
+        "chunk_id": 111,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            24
+        ],
+        "text": "• Estimating bigram probabilities: Pwnwn−1= C(wn−1wn) σwC(wn−1w) = C(wn−1wn) C(wn−1) • Estimating trigram probabilities: Pwnwn−2wn−1= C(wn−2wn−1wn) C(wn−2wn−1) • Estimating unigram probabilities: P(wn) = C(wn) σwC(w) = C(wn) CorpusSize Estimating N-Gram Probabilities Natural Language Processing 24 where C is the count of that pattern in the corpus C(wn) is the number of wn in the corpus, and CorpusSize is the total number of words in the corpus"
+    },
+    {
+        "chunk_id": 112,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            25
+        ],
+        "text": "• A mini-corpus: We augment each sentence with a special symbol <s> at the beginning of the sentence, to give us the bigram context of the first word, and special end-symbol </s>. <s> I am Sam </s> <s> Sam I am </s> <s> I fly </s> • Unique words: I, am, Sam, fly • Bigrams: <s> and </s> are also tokens. There are 6(4+2) tokens and 6*6=36 bigrams Estimating N-Gram Probabilities A Bigram Example Natural Language Processing 25 P(I|<s>)=2/3 P(Sam|<s>)=1/3 P(am|<s>)=0 P(fly|<s>)=0 P(<s>|<s>)=0 P(</s>|<s>)=0 P(I|I)=0 P(Sam|I)=0 P(am|I)=2/3 P(fly|I)=1/3 P(<s>|I)=0 P(</s>|I)=0 P(I|am)=0 P(Sam|am)=1/2 P(am|am)=0 P(fly|am)=0 P(<s>|am)=0 P(</s>|am)=1/2 P(I|Sam)=1/2 P(Sam|Sam)=0 P(am|Sam)=0 P(fly|Sam)=0 P(<s>|Sam)=0 P(</s>|Sam)=1/2 P(I|fly)=0 P(Sam|fly)=0 P(am|fly)=0 P(fly|fly)=0 P(<s>|fly)=0 P(</s>|fly)=1 P(I|</s>)=0 P(Sam|</s>)=0 P(am|</s>)=0 P(fly|</s>)=0 P(<s>|</s>)=1 or ? P(</s>|</s>)=0"
+    },
+    {
+        "chunk_id": 113,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            26
+        ],
+        "text": "• Unigrams: I, am, Sam, fly P(I)=3/8 P(am)=2/8 P(Sam)=2/8 P(fly)=1/8 • Trigrams: There are 6*6*6=216 trigrams. – Assume there are two tokens <s> <s> at the begining, and two tokens </s> </s> at the end. P(I|<s> <s>)=2/3 P(Sam|<s> <s>)=1/3 P(am|<s> I)=1/2 P(fly|<s> I)=1/2 P(I|<s> Sam)=1 P(Sam|I am)=1/2 P(</s>|I am)=1/2 P(</s>|am Sam)=1 P(</s>|Sam </s>)=1 Estimating N-Gram Probabilities Example"
+    },
+    {
+        "chunk_id": 114,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            27
+        ],
+        "text": "• There are 9332 sentences in the corpus. • Raw bigram counts of 8 words (out of 1446 words) Estimating N-Gram Probabilities Corpus: Berkeley Restaurant Project Sentences"
+    },
+    {
+        "chunk_id": 115,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            28
+        ],
+        "text": "• Unigram counts: • Normalize bigrams by unigram counts: Bigram Probability Values Estimating N-Gram Probabilities Corpus: Berkeley Restaurant Project Sentences"
+    },
+    {
+        "chunk_id": 116,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            29
+        ],
+        "text": "• Some other bigrams: P(i|<s>)=0.25 P(english|want)=0.0011 P(food|english)=0.5 P(</s>|food)=0.68 • Compute the probability of sentence I want English food P(<s> i want english food </s>) = P(i|<s>) P(want|i) P(english|want) P(food|english) P(</s>|food) = 0.25*0.33*0.0011*0.5*0.68 = 0.000031 Bigram Estimates of Sentence Probabilities"
+    },
+    {
+        "chunk_id": 117,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            30
+        ],
+        "text": "• Since probabilities are less than or equal to 1, the more probabilities we multiply together, the smaller the product becomes. – Multiplying enough n-grams together would result in numerical underflow. • By using log probabilities instead of raw probabilities, we get numbers that are not as small. – Adding in log space is equivalent to multiplying in linear space, so we combine log probabilities by adding them. • adding is faster than multiplying – The result of doing all computation and storage in log space is that we only need to convert back into probabilities if we need to report them at the end log(p1 p2 p3 p4) = log p1 + log p2 + log p3 + log p4 p1 p2 p3 p4 = exp ( log p1 + log p2 + log p3 + log p4 ) Log Probabilities"
+    },
+    {
+        "chunk_id": 118,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            31
+        ],
+        "text": "Machine Learning 31 Evaluating Language Models"
+    },
+    {
+        "chunk_id": 119,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            32
+        ],
+        "text": "• Does our language model prefer good sentences to bad ones? – Assign higher probability to “real” or “frequently observed” sentences than “ungrammatical” or “rarely observed” sentences? • We train parameters of our model on a training set. • We test the model’s performance on data we haven’t seen. – A test set is an unseen dataset that is different from our training set, totally unused. • An evaluation metric tells us how well our model does on the test set. Evaluating Language Models"
+    },
+    {
+        "chunk_id": 120,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            33
+        ],
+        "text": "• Extrinsic Evaluation of a N-gram language model is to use it in an application and measure how much the application improves. • To compare two language models A and B: – Use each of language model in a task such as spelling corrector, MT system. – Get an accuracy for A and for B • How many misspelled words corrected properly • How many words translated correctly – Compare accuracy for A and B • The model produces the better accuracy is the better model. • Extrinsic evaluation can be time-consuming. Evaluating Language Models Extrinsic Evaluation"
+    },
+    {
+        "chunk_id": 121,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            34
+        ],
+        "text": "• An intrinsic evaluation metric is one that measures the quality of a model independent of any application. • When a corpus of text is given and to compare two different n-gram models, – Divide the data into training and test sets, – Train the parameters of both models on the training set, and – Compare how well the two trained models fit the test set. • Whichever model assigns a higher probability to the test set • In practice, probability-based metric called perplexity is used instead of raw probability as our metric for evaluating language models. Evaluating Language Models Intrinsic Evaluation"
+    },
+    {
+        "chunk_id": 122,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            35
+        ],
+        "text": "• The best language model is one that best predicts an unseen test set – Gives the highest P(testset) • The perplexity of a language model on a test set is the inverse probability of the test set, normalized by the number of words. • Minimizing perplexity is the same as maximizing probability • The perpelexity PP for a test set W=w1w2...wN is PP(W) by chain rule • The perpelexity PP for bigrams: PP(W) Evaluating Language Models Perplexity"
+    },
+    {
+        "chunk_id": 123,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            36
+        ],
+        "text": "• Perplexity can be seen as the weighted average branching factor of a language. – The branching factor of a language is the number of possible next words that can follow any word. • Let’s suppose a sentence consisting of random digits • What is the perplexity of this sentence according to a model that assign P=1/10 to each digit? Evaluating Language Models Perplexity as branching factor"
+    },
+    {
+        "chunk_id": 124,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            37
+        ],
+        "text": "• Lower perplexity = better model • Training 38 million words, test 1.5 million words, WSJ • An intrinsic improvement in perplexity does not guarantee an (extrinsic) improvement in the performance of a language processing task like speech recognition or machine translation. – Nonetheless, because perplexity often correlates with such improvements, it is commonly used as a quick check on an algorithm. – But a model’s improvement in perplexity should always be confirmed by an end-to-end evaluation of a real task before concluding the evaluation of the model. Evaluating Language Models Perplexity"
+    },
+    {
+        "chunk_id": 125,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            38
+        ],
+        "text": "Machine Learning 38 Sampling Sentences from a Language Model"
+    },
+    {
+        "chunk_id": 126,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            39
+        ],
+        "text": "• Sampling from a distribution means to choose random points according to their likelihood. • Sampling from a language model means to generate some sentences, choosing each sentence according to its likelihood as defined by the model. • More likely to generate sentences that the model thinks have a high probability and less likely to generate sentences that the model thinks have a low probability. Sampling Sentences from a Language Model"
+    },
+    {
+        "chunk_id": 127,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            40
+        ],
+        "text": "• Choose a random bigram (<s>, w) according to its probability p(w|<s>) <s> I • Now choose a random bigram (I, x) according to its probability p(x|I) <s> I want • Now choose a random bigram (want, x) according to its probability p(x|want) <s> I want to • Now choose a random bigram (to, x) according to its probability p(x|to) <s> I want to eat • Now choose a random bigram (eat, x) according to its probability p(x|eat) <s> I want to eat Chinese • Now choose a random bigram (Chinese, x) according to its probability p(x|Chinese) <s> I want to eat Chinese food • Now choose a random bigram (food, x) according to its probability p(x|food) <s> I want to eat Chinese food </s> Generated Sentence: <s> I want to eat Chinese food </s> Sampling Sentences from a Language Model - a bigram model example"
+    },
+    {
+        "chunk_id": 128,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            41
+        ],
+        "text": "Machine Learning 41 Generalization an Smoothing"
+    },
+    {
+        "chunk_id": 129,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            42
+        ],
+        "text": "• We have to deal with words we haven’t seen before, which we call unknown words. • We can model these potential unknown words in the test set by adding a pseudo-word called <UNK> into our training set too. • One way to handle unknown words is: – Replace words in the training data by <UNK> based on their frequency. • For example we can replace by <UNK> all words that occur fewer than n times in the training set, where n is some small number, or • Equivalently select a vocabulary size V in advance (say 50,000) and choose the top V words by frequency and replace the rest by <UNK>. – Proceed to train the language model as before, treating <UNK> like a regular word. • Another way to handle unknown words is to use Add-k Smoothing. Unknown Words"
+    },
+    {
+        "chunk_id": 130,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            43
+        ],
+        "text": "• The n-gram model, like many statistical models, is dependent on the training corpus. – the probabilities often encode specific facts about a given training corpus. • N-grams only work well for word prediction if the test corpus looks like the training corpus – In real life, it often doesn’t – We need to train robust models that generalize! – One kind of generalization: Getting rid of Zeros! • Things that don’t ever occur in the training set, but occur in the test set • Zeros: things that don’t ever occur in the training set but do occur in the test set causes problem for two reasons. – First, underestimating the probability of all sorts of words that might occur, – Second, if probability of any word in test set is 0, entire probability of test set is 0. Generalization and Zeros"
+    },
+    {
+        "chunk_id": 131,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            44
+        ],
+        "text": "• To keep a language model from assigning zero probability to these unseen events, we’ll have to shave off a bit of probability mass from some more frequent events and give it to the events we’ve never seen. • This modification is called smoothing (or discounting). • There are many ways to do smoothing, and some of them are: – Add-1 smoothing (Laplace Smoothing) – Add-k smoothing, – Backoff and Interpolation Smoothing"
+    },
+    {
+        "chunk_id": 132,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            45
+        ],
+        "text": "• The simplest way to do smoothing is to add one to all the counts, before we normalize them into probabilities. – All the counts that used to be zero will now have a count of 1, the counts of 1 will be 2, and so on. • This algorithm is called Laplace smoothing (Add-1 Smoothing). • We pretend that we saw each word one more time than we did, and we just add one to all the counts!, Laplace Smoothing"
+    },
+    {
+        "chunk_id": 133,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            46
+        ],
+        "text": "Laplace Smoothing for Unigrams: • The unsmoothed maximum likelihood estimate of the unigram probability of the word wi is its count ci normalized by the total number of word tokens N: P(wi) = ci / N • Laplace smoothing adds one to each count. Since there are V words in the vocabulary and each one was incremented, we also need to adjust the denominator to take into account the extra V observations. PLaplace(wi) = (ci + 1) / (N + V) Laplace Smoothing ( Add-1 Smoothing )"
+    },
+    {
+        "chunk_id": 134,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            47
+        ],
+        "text": "• It is convenient to describe how a smoothing algorithm affects the numerator, by defining an adjusted count c*. – This adjusted count is easier to compare directly with the MLE counts and can be turned into a probability like an MLE count by normalizing by N. • The adjusted count ci ∗of word wi is: ci ∗wi = (ci + 1) N N+V Pi ∗wi = ci ∗wi / N = (ci + 1) / (N + V) = PLaplace(wi) • A related way to view smoothing is as discounting (lowering) some non-zero counts in order to get the probability mass that will be assigned to the zero counts. – Thus, instead of referring to the discounted counts c*, we might describe smoothing in terms of a relative discount dc, the ratio of the discounted counts to the original counts: dc = c* / c Discounting"
+    },
+    {
+        "chunk_id": 135,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            48
+        ],
+        "text": "• The normal bigram probabilities are computed by normalizing each bigram counts by the unigram count: • Add-one smoothed bigram probabilities: • Adjusted counts can be computed: Laplace Smoothing for Bigrams"
+    },
+    {
+        "chunk_id": 136,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            49
+        ],
+        "text": "Laplace-smoothed Bigrams Corpus: Berkeley Restaurant Project Sentences"
+    },
+    {
+        "chunk_id": 137,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            50
+        ],
+        "text": "Laplace-smoothed Bigrams Corpus: Berkeley Restaurant Project Sentences: Adjusted counts"
+    },
+    {
+        "chunk_id": 138,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            51
+        ],
+        "text": "• Add-one smoothing has made a very big change to the counts. – C(want to) changed from 608 to 238! – P(to|want) decreases from .66 in the unsmoothed case to .26 in the smoothed case. – Looking at discount d shows us how counts for each prefix word have been reduced; • discount for bigram want to is .39, while discount for Chinese food is .10, a factor of 10 • The sharp change in counts and probabilities occurs because too much probability mass is moved to all the zeros. • One alternative to add-one smoothing is to move a bit less of the probability mass from the seen to the unseen events. • Instead of adding 1 to each count, we add a fractional count k (.5? .05? .01?). • This algorithm is called add-k smoothing. Add-k Smoothing"
+    },
+    {
+        "chunk_id": 139,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            52
+        ],
+        "text": "• We can us Add-k smoothing to handle unknown words. Tiny Corpus: the cat sat on the hat on the mat #OfTokens=9 |V|=6 V={the,cat,sat,on,hat,mat} #(the)=3 #(cat)=1 #(sat)=1 #(on)=2 #(hat)=1 #(mat)=1 • Unsmoothed Unigram Probabilities: P(word)=#(word)/#OfTokens P(the)=3/9 P(cat)=1/9 P(sat)=1/9 P(on)=2/9 P(hat)=1/9 P(mat)=1/9 P(dog)=0/9=0 – Smoothed Unigram Probabilities: P(word) = (#(word)+1) / (#OfTokens+|V|) • Add <unk> token to Vocabulary with zero count: V={the,cat,sat,on,hat,mat,<unk>} |V|=7 • Smoothed Unigram Probabilities with Unknown Words: P(word) = (#(word)+1) /(#OfTokens+|V|) P(the)=4/16 P(cat)=2/16 P(sat)=2/16 P(on)=3/16 P(hat)=2/16 P(mat)=2/16 P(dog)=P(<unk>)=(0+1)/(9+7)=1/16 Using Add-1 Smoothing to Handle Unknown Words"
+    },
+    {
+        "chunk_id": 140,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            53
+        ],
+        "text": "Tiny Corpus: the cat sat on the hat on the mat #(the)=3 #(cat)=1 #(sat)=1 #(on)=2 #(hat)=1 #(mat)=1 • Unsmoothed Bigram Probabilities: P(w2|w1) = #((w1,w2)) / #(w1) P(cat|the)=1/3 P(hat|the)=1/3 P(mat|the)=1/3 P(sat|the)=0 ... P(dog|the)=0 P(the|on)=2/2 P(sat|on)=0 ... P(dog|on)=0 P(the|dog)=0 ... P(dog|dog)=0 • Add <unk> token to Vocabulary with zero count: V={the,cat,sat,on,hat,mat,<unk>} |V|=7 • Smoothed Bigram Probabilities with Unknown Words: P(w2|w1) = (#((w1,w2))+1) /(#(w1)+|V|) P(cat|the)=1+1/3+7=2/10 P(hat|the)=2/10 P(mat|the)=2/10 P(sat|the)=1/10 ... P(dog|the)=P(<unk>|the)=1/10 P(the|on)=2+1/2+7=3/9 P(sat|on)=1/9 ... P(dog|on)= P(<unk>|on)=1/9 P(the|dog)=P(the|<unk>)=0+1/0+7=1/7 ... P(dog|dog)= P(<unk>|<unk>)=0+1/0+7=1/7 Using Add-1 Smoothing to Handle Unknown Words - Bigrams"
+    },
+    {
+        "chunk_id": 141,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            54
+        ],
+        "text": "• Sometimes it helps to use less context • In backoff, we use the trigram if the evidence is sufficient, otherwise we use the bigram, otherwise the unigram. • In other words, we only “back off” to a lower-order n-gram if we have zero evidence for a higher-order n-gram. • In interpolation, we always mix the probability estimates from all the n-gram estimators, weighing and combining the trigram, bigram, and unigram counts. Smoothing: Backoff and Interpolation"
+    },
+    {
+        "chunk_id": 142,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            55
+        ],
+        "text": "• In simple linear interpolation, we combine different order n-grams by linearly interpolating all the models. • In a slightly more sophisticated version of linear interpolation, each λweight is computed by conditioning on the context. • Interpolation with context-conditioned weights: Smoothing: Backoff and Interpolation"
+    },
+    {
+        "chunk_id": 143,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            56
+        ],
+        "text": "• Use a held-out corpus • Choose λs to maximize the probability of held-out data: – Fix the N-gram probabilities (on the training data) – Then search for λs that give highest probability to held-out set: – There are various ways to find this optimal set of λs. Smoothing: Backoff and Interpolation How to set the lambdas? Natural Language Processing 56 Training Data Held-Out Data Test Data"
+    },
+    {
+        "chunk_id": 144,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            57
+        ],
+        "text": "• By using text from the web, it is possible to build extremely large language models. – Google created a very large set of n-gram counts from a corpus containing more than 1 trillion words. • Efficiency considerations are important when building language models that use such large sets of n-grams. – N-grams can also be shrunk by pruning, for example only storing n-grams with counts greater than some threshold (Google used threshold of 40) • Although we can build web-scale language models using more sophisticated smoothing approach (such as Kneser-Ney smoothing), a simpler smoothing algorithm may be sufficient with very large language models. Huge Language Models"
+    },
+    {
+        "chunk_id": 145,
+        "source": "lec03-LanguageModels.pdf",
+        "page_numbers": [
+            58
+        ],
+        "text": "• Language models offer a way to assign a probability to a sentence or a sequence of words (or tokens), and to predict a word (or token) from preceding words (or tokens). • N-grams are the simplest kind of language model. They estimate words from a fixed window of previous words. • N-gram language models can be evaluated on a test set using perplexity. The perplexity of a test set according is a function of the probability of the test set. • Sampling from a language model means to generate some sentences, choosing each sentence according to its likelihood as defined by the model • Smoothing algorithms provide a more sophisticated way to estimate the probability of n-grams. – Add-1 smoothing (or Add-k smoothing) is okay for some NLP tasks such as text categorization, it is not so good for language modeling. – Both backoff and interpolation are commonly used and they require discounting to create a probability distribution. Summary"
+    },
+    {
+        "chunk_id": 146,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            1
+        ],
+        "text": "Vector Semantics and Embeddings • Lexical Semantics • Vector Semantics • Embeddings: Word2vec"
+    },
+    {
+        "chunk_id": 147,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            2
+        ],
+        "text": "Lexical Semantics"
+    },
+    {
+        "chunk_id": 148,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            3
+        ],
+        "text": "Lexical Semantics • How should we represent the meaning of a word? – A model of word meaning should allow us to draw useful inferences that will help us solve meaning-related tasks like question-answering, summarization, plagiarism detection. • What do words mean? – Words are just strings (or indices wi in a vocabulary list) That's not very satisfactory! – In logic, the meaning of words can be represented by just spelling the word with small capital letters; representing the meaning of “dog” as DOG, and “cat” as CAT. • The meaning of \"dog\" is DOG; cat is CAT; ∀x DOG(x) ⟶MAMMAL(x) – Modern NLP algorithms use embeddings as the representation of word meaning • The linguistic study of word meaning is called Lexical Semantics."
+    },
+    {
+        "chunk_id": 149,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            4
+        ],
+        "text": "• What’s a word? – Types, tokens, stems, roots, inflected forms? • A word mouse might be defined in a dictionary as follows: • The form mouse is the lemma. – The form mouse would also be the lemma for the word mice; • dictionaries don’t have separate definitions for inflected forms like mice. – Similarly sing is the lemma for sing, sang, sung. • In many languages the infinitive form is used as the lemma for the verb. • The specific forms sung, carpets or sing are called word forms. Words, Lemmas and Senses Natural Language Processing 4 mouse (N) 1. any of numerous small rodents... 2. a hand-operated device that controls a cursor... lemma sense"
+    },
+    {
+        "chunk_id": 150,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            5
+        ],
+        "text": "• Each lemma can have multiple meanings; – the lemma mouse can refer to rodent or cursor control device. • We call each of these aspects of the meaning of mouse a word sense. • The fact that lemmas can be homonymous (have multiple senses) can make interpretation difficult. – mouse rodent or cursor control device. – Word sense disambiguation is the task of determining which sense of a word is being used in a particular context. • There can be many different relationships between word senses. – synonymy, antonym, similarity, superordinate/subordinate, ... Words, Lemmas and Senses"
+    },
+    {
+        "chunk_id": 151,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            6
+        ],
+        "text": "• When one word has a sense whose meaning is identical to a sense of another word, or nearly identical, we say the two senses of those two words are synonyms. – couch/sofa, big/large, car/automobile, vomit/throw up, ... • Note that there are probably no examples of perfect synonymy. – Even if many aspects of meaning are identical – Still may not preserve the acceptability based on notions of politeness, slang, register, genre, etc. • That’s my big sister a big plane • That’s my large sister a large plane • The Linguistic Principle of Contrast: – Difference in form difference in meaning Relation: Synonym"
+    },
+    {
+        "chunk_id": 152,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            7
+        ],
+        "text": "• Two word senses can be antonyms if they are opposites with respect to one feature of meaning. dark/light short/long fast/slow rise/fall hot/cold up/down in/out • Antonyms can define a binary opposition with respect to one feature of meaning or are at opposite ends of some scale. – long/short or big/little, which are at opposite ends of the length or size scale. – Reversives are another group of antonyms which describe change or movement in opposite directions, such as rise/fall or up/down. • Antonyms thus differ completely with respect to one aspect of their meaning but they are otherwise very similar, sharing almost all other aspects of meaning. – Thus, automatically distinguishing synonyms from antonyms can be difficult because they appear in similar contexts. Relation: Antonym"
+    },
+    {
+        "chunk_id": 153,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            8
+        ],
+        "text": "• While words don’t have many synonyms, most words do have lots of similar words. – Cat is not a synonym of dog, but cats and dogs are certainly similar words. • Similar words (words with similar meanings) share some element of meaning. – Although similar words are not synonyms, but they share some element of meaning. • Cat and dog are both animals (house pet). • Which words are similar? car suv bicycle eggplant • The notion of word similarity is very useful in larger semantic tasks. – Word similarity help to determine phrase or sentence similarity . – Phrase or sentence similarity is useful in NLP tasks as question answering, paraphrasing, and summarization. Relation: Word Similarity"
+    },
+    {
+        "chunk_id": 154,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            9
+        ],
+        "text": "• One way of getting values for word similarity is to ask humans to judge how similar one word is to another. – SimLex-999 dataset (Hill et al., 2015) gives values on a scale from 0 to 10 which range from near-synonyms (vanish, disappear) to pairs that scarcely seem to have anything in common (hole, agreement): Relation: Word Similarity Natural Language Processing 9 word1 word2 similarity vanish disappear 9.8 behave obey 7.3 belief impression 5.95 muscle bone 3.65 modest flexible 0.98 hole agreement 0.3"
+    },
+    {
+        "chunk_id": 155,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            10
+        ],
+        "text": "• Word Relatedness: The meaning of two words can be related in ways other than similarity. • The word relatedness is also called as word association. • Coffee is not similar to cup because they share practically no features. • But coffee and cup are related since they are associated in a shared event (the event of drinking coffee out of a cup). • Scalpel and surgeon are not similar but are related eventively (a surgeon tends to make use of a scalpel). Relation: Word Relatedness"
+    },
+    {
+        "chunk_id": 156,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            11
+        ],
+        "text": "• One common kind of relatedness between words is if they belong to the same semantic field. • A semantic field is a set of words which cover a particular semantic domain and bear structured relations with each other. Semantic Field Examples: – Hospitals: surgeon, scalpel, nurse, anesthetic, hospital – Restaurants: waiter, menu, plate, food, menu, chef, – Houses: door, roof, kitchen, family, bed • Semantic fields are also related to topic models. • Semantic fields and topic models are a very useful tool for discovering topical structure in documents. Relation: Word Relatedness - Semantic Field"
+    },
+    {
+        "chunk_id": 157,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            12
+        ],
+        "text": "• A semantic frame is a set of words that denote perspectives or participants in a particular type of event. – A commercial transaction is a kind of event in which one entity trades money to another entity in return for some good, after which the good changes hands. – The commercial transaction event can be encoded lexically by using verbs like buy or sell. • Semantic frames have semantic roles (like buyer, seller, goods), and words in a sentence can take on these roles. • Sam bought the book from John could be paraphrased as John sold the book to Sam by knowing – a commercial transaction can be encoded by buy or sell . – Semantic roles: • Buyer: Sam Seller: John Goods: book Relation: Word Relatedness - Semantic Frame"
+    },
+    {
+        "chunk_id": 158,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            13
+        ],
+        "text": "• A word (or word sense) is a hyponym (subordinate) of another word (or word sense) if the first is more specific, denoting a subclass of the other. • A word (or word sense) is a hypernym (superordinate) of another word (or word sense) if the first is more general, denoting a superclass of the other. – car is a subordinate of vehicle vehicle is a superordinate of car – mango is a subordinate of fruit fruit is a superordinate of mango Relation: Taxonomic Relations"
+    },
+    {
+        "chunk_id": 159,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            14
+        ],
+        "text": "• Hypernymy can also be defined in terms of entailment. – A word sense A is a hyponym of a word sense B if everything that is A is also B, and hence being an A entails being a B. • Another name for the hypernym/hyponym structure is the IS-A hierarchy, in which we say A IS-A B, or B subsumes A. – IS-A: car IS-A vehicle – Entailment: every car is a vehicle • Hypernymy is useful for tasks like textual entailment or question answering. – knowing that leukemia is a type of cancer would certainly be useful in answering questions about leukemia. Relation: Taxonomic Relations"
+    },
+    {
+        "chunk_id": 160,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            15
+        ],
+        "text": "• Words have affective meanings (or connotations). – connotation means the aspects of a word’s meaning that are related to a writer or reader’s emotions, sentiment, opinions, or evaluations. – positive connotations: happy – negative connotations: sad – positive evaluation: great, love – negative evaluation: terrible, hate • Positive or negative evaluation expressed through language is called sentiment. Relation: Connotation"
+    },
+    {
+        "chunk_id": 161,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            16
+        ],
+        "text": "Vector Semantics"
+    },
+    {
+        "chunk_id": 162,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            17
+        ],
+        "text": "• How can we build a computational model that successfully deals with the different aspects of word meaning (word senses, word similarity and relatedness, semantic fields and frames, connotation)? • There is NO perfect model that completely deals with each of the different aspects of word meaning. • One computational model is the usage of a lexicon such as WordNet: – WordNet is a database of lexical relations for English (and other languages). • The current best model to represent word meaning in NLP is vector semantics. Vector Semantics"
+    },
+    {
+        "chunk_id": 163,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            18
+        ],
+        "text": "• Ludwig Wittgenstein who was skeptical of the possibility of building a completely formal theory of meaning definitions for each word suggested instead that “the meaning of a word is its use in the language”. – That is, instead of using some logical language to define each word, we should define words by some representation of how the word was used by actual people. • In distributionalist approach, a word is defined by its environment or its distribution in language use. – Words are defined by their usages. • A word’s distribution is the set of contexts in which it occurs, the neighboring words or grammatical environments. • The idea is that two words that occur in very similar distributions (that occur together with very similar words) are likely to have the same meaning. Vector Semantics Distributionalist Approach"
+    },
+    {
+        "chunk_id": 164,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            19
+        ],
+        "text": "• We do not know the meaning of the word ongchoi, but we see its usage in the following sentences (contexts). – Ongchoi is delicious sauteed with garlic. – Ongchoi is superb over rice. • Some of context words of ongchoi (delicious, sauteed, garlic, rice) also occur in the following contexts. – ...spinach sauteed with garlic over rice... – ...spinach leaves are delicious... • The fact that the context words of ongchoi also occur around spinach can help us discover the similarity between spinach and ongchoi. – Ongchoi is “water spinach” Vector Semantics Distributionalist Approach: Example"
+    },
+    {
+        "chunk_id": 165,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            20
+        ],
+        "text": "• Vector semantics combines two intuitions: Distributionalist Intuition: Define a word by counting what other words occur in its environment. Vector Intuition: Define the meaning of a word w as a vector, a list of numbers, a point in N dimensional space. • There are various versions of vector semantics, each defining the numbers in the vector somewhat differently, but in each case the numbers are based in some way on counts of neighboring words. • The idea of vector semantics is to represent a word as a point in some multidimensional semantic space. Vector Semantics"
+    },
+    {
+        "chunk_id": 166,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            21
+        ],
+        "text": "• Vectors for representing words are generally called embeddings, because the word is embedded in a particular vector space. Vector Semantics: embeddings Natural Language Processing 21 A two-dimensional projection of embeddings (learned for a sentiment analysis task) for some words and phrases, showing that words with similar meanings are nearby in space. positive and negative words seem to be located in distinct portions of the space"
+    },
+    {
+        "chunk_id": 167,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            22
+        ],
+        "text": "• We define meaning of a word as a vector, and those vectors are called as embeddings. • Every modern NLP algorithm uses embeddings as the representation of word meaning • Embeddings are a fine-grained model of meaning for similarity. – In embeddings, similar words appear \"nearby in space\". – In Sentiment Analysis: • With words, requires same word to be in training and test. • With embeddings, ok if similar words occurred!!! • Vector semantic models are also extremely practical because they can be learned automatically from text without any complex labeling or supervision. Vector Semantics: embeddings"
+    },
+    {
+        "chunk_id": 168,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            23
+        ],
+        "text": "• We will look at two vector semantic models : tf-idf model: – often used a baseline, very long vectors that are sparse, – the meaning of a word is defined by a simple function of the counts of nearby words. word2vec model: – Dense vectors – Representation is created by training a classifier to distinguish nearby and far- away words. Vector Semantics: embeddings"
+    },
+    {
+        "chunk_id": 169,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            24
+        ],
+        "text": "Vector Semantics: Words and Vectors"
+    },
+    {
+        "chunk_id": 170,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            25
+        ],
+        "text": "• Vector models of meaning are generally based on a co-occurrence matrix, a way of representing how often words co-occur. • In a term-document matrix, each row represents a word in the vocabulary and each column represents a document from some collection of documents. • Each document is represented by a vector of words. – The vector for a document is a point in |V|-dimensional space. Term-Document Matrix Natural Language Processing 25 • The term-document matrix for four words in four Shakespeare plays. • The red boxes show that each document is represented as a column vector of length four."
+    },
+    {
+        "chunk_id": 171,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            26
+        ],
+        "text": "• A spatial visualization of the document vectors for the four Shakespeare play documents, showing just two of the dimensions, corresponding to the words battle and fool. • The comedies have high values for the fool dimension and low values for the battle dimension. Visualizing Document Vectors"
+    },
+    {
+        "chunk_id": 172,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            27
+        ],
+        "text": "• Term-document matrices are used to find similar documents for the task of information retrieval. – Two documents that are similar tend to have similar words. • The vectors of two comedy documents are similar and they are different than the vectors of two history documents. – Comedies have more fools and wit and fewer battles. Term-Document Matrix"
+    },
+    {
+        "chunk_id": 173,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            28
+        ],
+        "text": "• Words can be vectors too! • The word vector is a row vector rather than a column vector. – The four dimensions of the vector for fool, wit, battle, good. – Each entry in the vector thus represents the counts of the word’s occurrence in the document corresponding to that dimension. – battle is \"the kind of word that occurs in history documents (Julius Caesar and Henry V)\" – fool is \"the kind of word that occurs in comedies, especially Twelfth Night\" Words as Vectors"
+    },
+    {
+        "chunk_id": 174,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            29
+        ],
+        "text": "• Rather than the term-document matrix, we use the term-term matrix, more commonly called the word-word matrix (or the term-context matrix) in which the columns are labeled by (context) words rather than documents. – The matrix is |V|x|V| matrix and each cell records number of times the row (target) word and column (context) word co-occur in some context in the training corpus. • The context could be the document, in which case the cell represents the number of times the two words appear in the same document. • It is most common to use smaller contexts: generally a window around the word, for example of 4 words to left and 4 words to right, in which case the cell represents number of times column word occurs in such a ±4 word window around row word. • Each row in word-word matrix is co-occurrence vector (context vector) of that row (target) word. • Two words are similar in meaning if their context vectors are similar. Word-Word Matrix"
+    },
+    {
+        "chunk_id": 175,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            30
+        ],
+        "text": "• Co-occurrence vectors for four words, computed from the Wikipedia corpus, showing only six of the dimensions. – A real vector would have vastly more dimensions and thus be much sparser. – cherry and strawberry are more similar to each other (both pie and sugar tend to occur in their window). – digital and information are more similar to each other. Word-Word Matrix"
+    },
+    {
+        "chunk_id": 176,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            31
+        ],
+        "text": "Word-Word Matrix Natural Language Processing 31 • A spatial visualization of word vectors for digital and information, showing just two of the dimensions, corresponding to the words data and result. • In real life these vectors aren't just of length 2. The length of the vector, is generally the size of the vocabulary (more than 50,000). • Since most of these numbers are zero these are sparse vector representations."
+    },
+    {
+        "chunk_id": 177,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            32
+        ],
+        "text": "• To define similarity between two target words v and w, we need a measure for taking two such vectors and giving a measure of vector similarity. • The most common similarity metric is the cosine of the angle between the vectors. • The cosine is based on dot product operator, also called inner product: • The dot product acts as a similarity metric because: – It will tend to be high just when the two vectors have large values in the same dimensions. – Alternatively, vectors that have zeros in different dimensions—orthogonal vectors—will have a dot product of 0, representing their strong dissimilarity. Cosine for Measuring Similarity"
+    },
+    {
+        "chunk_id": 178,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            33
+        ],
+        "text": "• The raw dot-product has a problem as a similarity metric: it favors long vectors. • The vector length is defined as: – The dot product is higher if a vector is longer, with higher values in each dimension. – More frequent words have longer vectors, since they tend to co-occur with more words and have higher co-occurrence values with each of them. – The raw dot product will be higher for frequent words. – But this is a problem; we’d like a similarity metric that tells us how similar two words are regardless of their frequency. Cosine for Measuring Similarity"
+    },
+    {
+        "chunk_id": 179,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            34
+        ],
+        "text": "• The normalized dot product is same as cosine of the angle between two vectors. • Cosine similarity metric between two vectors vand wcan be computed as: • The cosine value ranges from 1 for vectors pointing in the same direction, through 0 for vectors that are orthogonal, to -1 for vectors pointing in opposite directions. • But raw frequency values are non-negative, so cosine for these vectors ranges from 0 to 1. Cosine for Measuring Similarity"
+    },
+    {
+        "chunk_id": 180,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            35
+        ],
+        "text": "• Cosine computes which of the words cherry or digital is closer in meaning to information. • The model decides that information is closer to digital than it is to cherry. – cos(0) = 1 cos(90) = 0 Cosine for Measuring Similarity"
+    },
+    {
+        "chunk_id": 181,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            36
+        ],
+        "text": "• A graphical demonstration of cosine similarity, showing vectors for three words (cherry, digital, and information) in the two dimensional space defined by counts of the words pie and computer in the neighborhood. – The angle between digital and information is smaller than the angle between cherry and information. – When two vectors are more similar, the cosine is larger but the angle is smaller Cosine for Measuring Similarity"
+    },
+    {
+        "chunk_id": 182,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            37
+        ],
+        "text": "• Although frequency is important, but simple frequency isn’t the best measure of association between words. • Word that occur nearby frequently (maybe sugar appears often in our corpus near cherry) are more important than words that only appear once or twice. • On the other hand, words that are too frequent such as the or a are unimportant. • How can we balance these two conflicting constraints? – We need a function that resolves this frequency paradox! one solution is TF-IDF (term frequency _ inverse document frequency) – TF-IDF value (the ‘-’ here is a hyphen, not a minus sign) is the product of two terms, each term capturing one of these two intuitions. TF-IDF: Weighing Terms in Vector"
+    },
+    {
+        "chunk_id": 183,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            38
+        ],
+        "text": "tf: term frequency: the frequency of the word in the document. – frequency is down-weighted by using its log value. • a word appearing 100 times in a document doesn’t make that word 100 times more likely to be relevant to the meaning of the document. • term frequency: tft,d = count(t,d) • term frequency (instead of using raw count, we can squash a bit) – count=0tf=0; count=1tf=1; count=10tf=2; count=100tf=3 • Term frequency can also be defined as: tft,d = count(t,d) / #ofwords(d) TF-IDF"
+    },
+    {
+        "chunk_id": 184,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            39
+        ],
+        "text": "idf: inverse document frequency: give a higher weight to words that occur only in a few documents. – Terms that are limited to a few documents are useful for discriminating those documents; terms that occur frequently across the entire collection aren’t as helpful. – Document frequency dft of a term t is the number of documents it occurs in. – Inverse document frequency idf can be using the fraction N/dft where N is the number of documents in the collection. • Because of the large number of documents in many collections, this measure is usually squashed with a log function. Inverse document frequency idft is defined as: where N is the number of documents in the collection and dft is the number of documents that contain the term t. TF-IDF"
+    },
+    {
+        "chunk_id": 185,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            40
+        ],
+        "text": "TF-IDF Value: • tf-idf weighting of the value wt,d for term t in document d combines term frequency with idf: wt,d = tft,d * idft TF-IDF"
+    },
+    {
+        "chunk_id": 186,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            41
+        ],
+        "text": "• A collection contains 37 documents (Shakespeare’s play): • idf values of some words tft,d values in this collection: • A tf-idf weighted term-document matrix for four words in four Shakespeare plays. TF-IDF – Example Natural Language Processing 41 log10(37/1)=1.57 log10(37/2)=1.27 log10(37/36)=0.012 log10(37/37)=0 tffool,AYLI =tffool,AYLI * idffool =(1+log10(36))*0.012=0.030"
+    },
+    {
+        "chunk_id": 187,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            42
+        ],
+        "text": "• A tf-idf vector model of a target word is a vector with dimensions corresponding to all the words in the vocabulary. – The values in each dimension are the frequency with which the target word co-occurs with each neighboring context word, weighted by tf-idf. – The model computes the similarity between two words x and y by taking the cosine of their tf-idf vectors; high cosine, high similarity. • To compare two documents: – Take the centroid of vectors of all the words in the document – Given k word vectors w1,...,wk, centroid document vector d is: – Given two documents, we can then compute their centroid document vectors d1 and d2, and estimate the similarity between the two documents by cos(d1,d2). TF-IDF Vector Models"
+    },
+    {
+        "chunk_id": 188,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            43
+        ],
+        "text": "• An alternative weighting function to tf-idf is called PPMI (positive pointwise mutual information). – PPMI draws on the intuition that best way to weigh the association between two words is to ask how much more the two words co-occur in our corpus than we would have a priori expected them to appear by chance. • Pointwise mutual information is a measure of how often two events x and y occur, compared with what we would expect if they were independent: • The pointwise mutual information between a target word w and a context word c is then defined as: Pointwise Mutual Information (PMI)"
+    },
+    {
+        "chunk_id": 189,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            44
+        ],
+        "text": "• PMI ranges from −∞ to +∞ • But the negative values are problematic – Things are co-occurring less than we expect by chance – Unreliable without enormous corpora – So, we just replace negative PMI values by 0 – Positive PMI (PPMI) between a target word w and a context word c: Positive Pointwise Mutual Information"
+    },
+    {
+        "chunk_id": 190,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            45
+        ],
+        "text": "• We have a co-occurrence matrix with W rows (target words) and C columns (contexts), where fij gives the number of times word wi occurs in context cj. • We can compute a PPMI matrix where PPMIij gives the PPMI value of word wi with context cj as follows: Natural Language Processing 45 Computing PPMI on a Term-Context Matrix"
+    },
+    {
+        "chunk_id": 191,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            46
+        ],
+        "text": "• Compute PPMI(w=information, c=data), Computing PPMI on a Term-Context Matrix – Example Natural Language Processing 46 joint probabilities computed from the counts"
+    },
+    {
+        "chunk_id": 192,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            47
+        ],
+        "text": "• PPMI Matrix – The PPMI matrix showing the association between words and context words – Note that most of the 0 PPMI values are ones that had a negative PMI, we replace negative values by zero. Computing PPMI on a Term-Context Matrix – Example"
+    },
+    {
+        "chunk_id": 193,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            48
+        ],
+        "text": "• PMI has the problem of being biased toward infrequent events; – very rare words tend to have very high PMI values. • One way to reduce this bias is to slightly change computation for P(c), using a different function P(c) that raises contexts to power of : • Raise the context probabilities to α= 0.75: • This helps because Pαc> Pcfor rare c • Consider two events, P(a) = .99 and P(b) = .01 Pα a = .99.75 .99.75+.01.75 = .97 Pα b = .01.75 .99.75+.01.75 = .03 Weighting PMI Giving rare context words slightly higher probability"
+    },
+    {
+        "chunk_id": 194,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            49
+        ],
+        "text": "Vector Semantics • Word2vec"
+    },
+    {
+        "chunk_id": 195,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            50
+        ],
+        "text": "• TF-IDF and PPMI vectors are – long vectors with dimensions corresponding to the words in the vocabulary, i.e. their lengths are |V| which is the number of words in the language and |V| can be around 50,000. – sparse, i.e most of the elements in those vectors are zero. • There are no negative values. • In most of NLP tasks, dense vectors work better than sparse vectors. • Dense vectors are short, and their lengths are between 50 and 1000. – They are dense, i.e. their most-elements are non-zero. – The values will be real-valued numbers that can be negative. TF-IDF and PPMI Vectors"
+    },
+    {
+        "chunk_id": 196,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            51
+        ],
+        "text": "Why dense vectors? • Short vectors may be easier to use as features in machine learning (less weights to tune). • Dense vectors may generalize better than storing explicit counts. • They may do better at capturing synonymy: – car and automobile are synonyms; but they are in distinct dimensions – a neighboring word with car and a neighboring word with automobile should be similar, but they are not similar. • In practice, dense vectors work better. Sparse versus Dense Vectors"
+    },
+    {
+        "chunk_id": 197,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            52
+        ],
+        "text": "• One of the most popular embedding method is Word2vec (Mikolov et al. 2013). • Word2vec embeddings are static embeddings, meaning that the method learns one fixed embedding for each word in the vocabulary. • Later we will talk dynamic contextual embeddings methods like BERT, ELMo representations, in which the vector for each word is different in different contexts. • The Word2vec methods are very fast, efficient to train and easily available online with code and pretrained embeddings. – Main dense vector idea: predict rather than count . • Popular dense static embeddings: – Word2vec (Mikolov et al.) https://code.google.com/archive/p/word2vec/ – Fasttext http://www.fasttext.cc/ – Glove (Manning et al.) http://nlp.stanford.edu/projects/glove/ Word2vec"
+    },
+    {
+        "chunk_id": 198,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            53
+        ],
+        "text": "• The intuition of word2vec is: – Instead of counting how often each word w occurs near \"apricot\" – Train a classifier on a binary prediction task: • Is w likely to show up near \"apricot\"? • We don’t actually care about this task – But we'll take the learned classifier weights as the word embeddings. Brilliant insight: Use running text (plain text) as implicitly supervised training data! • A word s near apricot acts as gold ‘correct answer’ to the question “Is word w likely to show up near apricot?” • No need for hand-labeled supervision. Word2vec"
+    },
+    {
+        "chunk_id": 199,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            54
+        ],
+        "text": "The intuition of skip-gram is: 1. Treat the target word and a neighboring context word as positive examples. 2. Randomly sample other words in the lexicon to get negative samples 3. Use logistic regression to train a classifier to distinguish those two cases 4. Use the regression weights as the embeddings Word2vec: Skip-Gram Algorithm skip-gram with negative sampling (SGNS)"
+    },
+    {
+        "chunk_id": 200,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            55
+        ],
+        "text": "• Assume that context words are those in +/- 2 word window. • A training sentence: ... lemon, a tablespoon of apricot jam a pinch ... c1 c2 target c3 c4 Skip-Gram Training Data"
+    },
+    {
+        "chunk_id": 201,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            56
+        ],
+        "text": "• Our goal is to train a classifier such that, – Given a tuple (w,c) of a target word t paired with a context word c • (apricot, jam) • (apricot, aardvark) – it will return the probability that c is a real context word (true for jam, false for aardvark): P(+ | w,c) Probability that word c is a real context word for w P(− | w,c) = 1−P(+|w,c) Probability that word c is not a real context word for w Skip-Gram Goal"
+    },
+    {
+        "chunk_id": 202,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            57
+        ],
+        "text": "The intuition of the skipgram model is to base this probability on similarity: • A word is likely to occur near the target if its embedding is similar to the target embedding. • Two vectors are similar if they have a high dot product. – Similarity(w,c) ≈w ∙ c – The dot product w.c is not a probability, it’s just a number ranging from −∞to +∞. How to Compute P(+|w,c)?"
+    },
+    {
+        "chunk_id": 203,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            58
+        ],
+        "text": "• To turn dot product into a probability, we’ll use logistic or sigmoid function (x). • The probability that word c is a real context word for target word t is: How to Compute P(+|t,c)? Turning dot product into a probability"
+    },
+    {
+        "chunk_id": 204,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            59
+        ],
+        "text": "• We need to take account of the multiple context words in the window. • Skip-gram makes the strong but very useful simplifying assumption that all context words are independent, allowing us to just multiply their probabilities: – Skip-gram trains a probabilistic classifier that, given a test target word t and its context window of k words c1:L, assigns a probability based on how similar this context window is to the target word. – The probability is based on applying the logistic (sigmoid) function to the dot product of the embedings of the target word with each context word. How to Compute P(+|t,c)? For all the context words:"
+    },
+    {
+        "chunk_id": 205,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            60
+        ],
+        "text": "Learning skip-gram embeddings Machine Learning"
+    },
+    {
+        "chunk_id": 206,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            61
+        ],
+        "text": "• Skip-gram actually stores two embeddings for each word, one for the word as a target, and one for the word considered as context. • Thus the parameters we need to learn are two matrices W and C, each containing an embedding for every one of the |V| words in the vocabulary skip-gram embeddings to be learned"
+    },
+    {
+        "chunk_id": 207,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            62
+        ],
+        "text": "• Training sentence: ... lemon, a tablespoon of apricot jam a pinch ... c1 c2 target w c3 c4 • Training data: pairs centering on apricot • Assume a +/- 2 word window is used. Learning skip-gram embeddings Skip-Gram Training Data"
+    },
+    {
+        "chunk_id": 208,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            63
+        ],
+        "text": "• Training sentence: ... lemon, a tablespoon of apricot jam a pinch ... c1 c2 w c3 c4 Learning skip-gram embeddings Skip-Gram Training Natural Language Processing 63 positive examples + w c apricot tablespoon apricot of apricot jam apricot a • For each positive example, we'll create k negative examples. • Using noise words • Noise word is any random word that isn't target word w (apricot)"
+    },
+    {
+        "chunk_id": 209,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            64
+        ],
+        "text": "• Training sentence: ... lemon, a tablespoon of apricot jam a pinch ... c1 c2 w c3 c4 Learning skip-gram embeddings Skip-Gram Training Natural Language Processing 64 • Create k (=2) negative examples. • We’ll have 2 negative examples for each positive example w,cpos. • The noise words are chosen according to their weighted unigram frequency. positive examples + w c apricot tablespoon apricot of apricot jam apricot a negative examples - w c w c apricot aardvark apricot twelve apricot puddle apricot hello apricot where apricot dear apricot coaxial apricot forever"
+    },
+    {
+        "chunk_id": 210,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            65
+        ],
+        "text": "• Could pick w as a noise word according to their unigram frequency P(w) • More common to chosen then according to Pα(w) • α= 0.75 works well because it gives rare noise words slightly higher probability • To show this, imagine two events P(a)=.99 and P(b) = .01: Learning skip-gram embeddings Choosing noise words"
+    },
+    {
+        "chunk_id": 211,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            66
+        ],
+        "text": "• Let's represent words as vectors of some length (say 300), randomly initialized. • So, we start with 300*V random parameters • Over the entire training set, we’d like to adjust those word vectors such that we – Maximize the similarity of the target word w, context word c pairs (w,c) drawn from the positive data – Minimize the similarity of the pairs (w,c) drawn from the negative data. • We’ll start with 0 or random weights • Then adjust the word weights to make the positive pairs more likely and the negative pairs less likely over the entire training set: Learning skip-gram embeddings Setup"
+    },
+    {
+        "chunk_id": 212,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            67
+        ],
+        "text": "• We want to maximize • Maximize the + label for the pairs from the positive training data, and the – label for the pairs sample from the negative data. Learning skip-gram embeddings Objective Criteria"
+    },
+    {
+        "chunk_id": 213,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            68
+        ],
+        "text": "• Focusing in on one word/context pair (w,c) with its k noise words neg1...negk, the loss function is: • That is, we want to maximize the dot product of the word with the actual context word, and minimize the dot products of the word with the k negative sampled non-neighbor words. – all multiplied because we assume independence. Learning skip-gram embedings Loss function for one target word w with cpos , cneg1 ...cnegk"
+    },
+    {
+        "chunk_id": 214,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            69
+        ],
+        "text": "• We can then use stochastic gradient descent to train to this objective, – iteratively modifying the parameters (the embeddings for each target word t and each context word or noise word c in the vocabulary) to maximize the objective. • Skip-gram model actually learns two separate embeddings for each word w: – target embedding w and – context embedding c. • These embeddings are stored in two matrices, – target matrix W and – context matrix C. • We’ll adjust the word weights to make the positive pairs more likely and the negative pairs less likely, over the entire training set. Learning skip-gram embeddings Train using gradient descent"
+    },
+    {
+        "chunk_id": 215,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            70
+        ],
+        "text": "• The skip-gram model tries to shift embeddings so the target embeddings (here for apricot) are closer to (have a higher dot product with) context embeddings for nearby words (here jam) and further from (lower dot product with) context embeddings for noise words that don’t occur nearby (here Tolstoy and matrix). Learning skip-gram embeddings Intuition of one step of gradient descent"
+    },
+    {
+        "chunk_id": 216,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            71
+        ],
+        "text": "• To get the gradient, we need to take the derivative of the loss function with respect to the different embeddings. – We'll need a derivate for the C embeddings and for the W embeddings. – And we'll want a different derivative for the weights for the positive context examples and the negative context examples, since we want to move them in opposite directions. • The derivatives are Learning skip-gram embeddings The derivatives of the loss function"
+    },
+    {
+        "chunk_id": 217,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            72
+        ],
+        "text": "• Just as in logistic regression, then, the learning algorithm starts with randomly initialized W and C matrices, and then walks through the training corpus using gradient descent to move W and C so as to maximize the objective. • Update equations going from time step t to t + 1 in stochastic gradient descent. Learning skip-gram embeddings Update equation in stochastic gradient descent"
+    },
+    {
+        "chunk_id": 218,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            73
+        ],
+        "text": "Semantic properties of embeddings Machine Learning"
+    },
+    {
+        "chunk_id": 219,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            74
+        ],
+        "text": "Similarity depends on window size C • One parameter that is relevant to both sparse tf-idf vectors and dense word2vec vectors is the size of the context window used to collect counts. Short context windows most similar words to a target word w tend to be semantically similar words with same parts of speech. Long context windows the highest cosine words to a target word w tend to be words that are topically related but not similar. Example: window of +/-2 the most similar words to the word Hogwarts (from the Harry Potter series) were names of other fictional schools: Sunnydale (from Buffy the Vampire Slayer) or Evernight (from a vampire series). window of +/-5 the most similar words to Hogwarts were other words topically related to the Harry Potter series: Dumbledore, Malfoy, and half-blood. Semantic properties of embeddings"
+    },
+    {
+        "chunk_id": 220,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            75
+        ],
+        "text": "• Another semantic property of embeddings is their ability to capture relational meanings. vector(‘king’) - vector(‘man’) + vector(‘woman’) ≈vector(‘queen’) vector(‘Paris’) - vector(‘France’) + vector(‘Italy’) ≈vector(‘Rome’) Analogy: Embeddings capture relational meaning!"
+    },
+    {
+        "chunk_id": 221,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            76
+        ],
+        "text": "• Relational properties of the vector space, shown by projecting vectors onto two dimensions Analogy: Embeddings capture relational meaning!"
+    },
+    {
+        "chunk_id": 222,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            77
+        ],
+        "text": "• offsets seem to capture comparative and superlative morphology Analogy: Embeddings capture relational meaning!"
+    },
+    {
+        "chunk_id": 223,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            78
+        ],
+        "text": "• Train embeddings on old books to study changes in word meaning!! Embeddings and Historical Semantics"
+    },
+    {
+        "chunk_id": 224,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            79
+        ],
+        "text": "• Compare to human scores on word similarity-type tasks: • WordSim-353 (Finkelstein et al., 2002) • SimLex-999 (Hill et al., 2015) • Stanford Contextual Word Similarity (SCWS) dataset (Huang et al., 2012) • TOEFL dataset: • Levied is closest in meaning to: imposed, believed, requested, correlated Evaluating Vector Models"
+    },
+    {
+        "chunk_id": 225,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            80
+        ],
+        "text": "• In vector semantics, a word is modeled as a vector — a point in high-dimensional space, also called an embedding. • Vector semantic models fall into two classes: sparse and dense. Sparse Models: • In sparse models like tf-idf each dimension corresponds to a word in the vocabulary. • Cell in sparse models are functions of co-occurrence counts. • The term document matrix has rows for each word (term) in the vocabulary and a column for each document. • The word-context matrix has a row for each (target) word in the vocabulary and a column for each context term in the vocabulary. • A common sparse weighting is tf-idf, which weights each cell by its term frequency and inverse document frequency. • Word and document similarity is computed by computing the dot product between vectors. The cosine of two vectors—a normalized dot product—is the most popular such metric. • PPMI (pointwise positive mutual information) is an alternative weighting scheme to tf-idf. Vector Semantics: Summary"
+    },
+    {
+        "chunk_id": 226,
+        "source": "lec07-VectorSemantics_Word2vec.pdf",
+        "page_numbers": [
+            81
+        ],
+        "text": "Dense Models: • Dense vector models have dimensionality 50-300 and the dimensions are harder to interpret. • The word2vec family of models, including skip-gram, is a popular efficient way to compute dense embeddings. • Skip-gram trains a logistic regression classifier to compute the probability that two words are ‘likely to occur nearby in text’. – This probability is computed from the dot product between the embeddings for the two words, • Skip-gram uses stochastic gradient descent to train the classifier, by learning embeddings that have a high dot-product with embeddings of words that occur nearby and a low dot-product with noise words. • Other important embedding algorithms include GloVe, and fasttext. Vector Semantics: Summary"
+    },
+    {
+        "chunk_id": 227,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            1
+        ],
+        "text": "Transformers and Large Language Models • Transformers – Self Attention Networks • Large Language Models"
+    },
+    {
+        "chunk_id": 228,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            2
+        ],
+        "text": "Transformers – Self Attention Networks"
+    },
+    {
+        "chunk_id": 229,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            3
+        ],
+        "text": "Transformer – A Self Attention Network Pretraining: learning knowledge about language and world from vast amounts of text. • The resulting pretrained language models are called as large language models. • The transformer is a standard architecture for building large language models. • The transformer makes use of a novel mechanism called self-attention, which developed out of the idea of attention that was introduced for RNNs. • Generally, the input to a transformer is a sequence of words, and the output is a prediction for what word comes next, as well as a sequence of contextual embedding that represents the contextual meaning of each of the input words."
+    },
+    {
+        "chunk_id": 230,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            4
+        ],
+        "text": "• Like the LSTMs, transformers can handle distant information • But unlike LSTMs, transformers are not based on recurrent connections – Transformers can be more efficient to implement at scale. The training can be parallelized. • Transformers are made up of stacks of transformer blocks, • Each transformer block which is a multilayer network maps sequences of input vectors (x1,...,xn) to output vectors (x1,...,xn) of the same length. • These transformer blocks are made by combining: – simple linear layers – feedforward networks – self-attention layers • Self-attention allows a network to directly extract and use information from arbitrarily large contexts without the need to pass it through intermediate recurrent connections as in RNNs Transformers vs. LSTMs"
+    },
+    {
+        "chunk_id": 231,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            5
+        ],
+        "text": "Intuition of a transformer: Using a series of layers, a transformer can build up richer and richer contextualized representations of the meanings of input words or tokens. – Although input is referred as a sequence of words for convenience, technically input is first tokenized by an algorithm like BPE (Byte-Pair Encoding), so it is a series of tokens rather than words. • At each layer of a transformer, to compute the representation of a word i: – Its representation at the previous layer is combined with information from the representations of the neighboring words. – The goal is to produce a contextualized representation for each word at each position. • Transformers produce contextualized versions of word vectors. • A contextualized representation represents what this word means in the particular context in which it occurs. Transformers - intuition"
+    },
+    {
+        "chunk_id": 232,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            6
+        ],
+        "text": "• The concept of context can be used in two ways in self-attention. – In backward looking (casual) self-attention, the context is any of the prior words. – In bidirectional self-attention, the context can include future words (like in BERT). • When processing each item in the input (in backward looking self-attention): – The model has access to all the inputs up to and including the one under consideration – No access to information about inputs beyond the current one (only left context) – The computation performed for each item is independent of all the other computations • Easily parallelize both forward inference and training of such models Self-Attention backward-looking (causal) self-attention"
+    },
+    {
+        "chunk_id": 233,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            7
+        ],
+        "text": "Attention-based approach: Compare an item to a collection of other items in a way that reveals their relevance in the current context. Self-Attention: The set of comparisons is made to other elements within a given sequence; • the result of these comparisons is then used to compute an output for the current input Self-Attention"
+    },
+    {
+        "chunk_id": 234,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            8
+        ],
+        "text": "• Computation of the output value ai is based on a set of comparisons (dot product) between the input xi and its preceding elements x1 and x2, and to xi itself. 1. The first step is to compute a similarity between xi and xj : score(xi,xj) = xi.xj 2. Normalize them with a softmax to create a vector of weights, αij 3. Generate ai Self-Attention Simple Variant Natural Language Processing 8 ij is a proportional relevance of each input to input i (current focus of attention). • weight will likely be highest for the current focus element i, since xi is very similar to itself. • Other context words may also be similar to i, and softmax also assign some weight to them. Attention Value"
+    },
+    {
+        "chunk_id": 235,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            9
+        ],
+        "text": "• Transformers allow us to create a more sophisticated way of representing how words can contribute to the representation of longer inputs. • Each input embedding plays three different roles during attention process : – Query : The current focus of attention when being compared to all the other preceding inputs. – Key : In its role as a preceding input being compared to the current focus of attention. – Value : As used to compute the output for the current focus of attention. • To capture these three different roles, transformers introduce weight matrices WQ, WK, and WV. • These weights project each input vector xi into a representation of its role as a query, key, or value. Self-Attention"
+    },
+    {
+        "chunk_id": 236,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            10
+        ],
+        "text": "• The inputs x and outputs y of transformers, as well as the intermediate vectors after the various layers, all have the same dimensionality 1×d • Let’s assume the dimensionalities of the transform matrices are WQ∈Rd×dk, WK∈Rd×dk, and WV∈Rd×d – The dimension of WV can be Rd×dv. In this case, we may need projection from dv to d dimension. • Both query qi and key ki are of dimensionality of 1×dk. • Given these projections, the score between a current focus of attention xi and xj (preceding context) consists of a dot product between its query vector qi and the preceding element’s key vectors kj. • The result of a dot product can be an arbitrarily large divide the dot product by the square root of the dimensionality of the query and key vectors Self-Attention Layer"
+    },
+    {
+        "chunk_id": 237,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            11
+        ],
+        "text": "Self-Attention Layer Natural Language Processing 11 Calculating the value of a3, the third element of a sequence using causal (left-to-right) self-attention."
+    },
+    {
+        "chunk_id": 238,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            12
+        ],
+        "text": "• The input of a transformer is a sequence of embeddings of N tokens : XRN×d – Transformers for large language models can have an input length N=1024,2048 or 4096. • We can multiply X by the key, query, and value matrices to produce matrices Q, K and V containing all the query, key, and value vectors: • We can reduce the entire self-attention step for an entire sequence of N tokens to the following computation Self-Attention Layer"
+    },
+    {
+        "chunk_id": 239,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            13
+        ],
+        "text": "• It would be difficult for a single self-attention model to learn to capture all of the different kinds of parallel relations among its inputs. • Transformers address this issue with multihead self-attention layers. • Sets of self-attention layers, called heads, that reside in parallel layers at the same depth in a model, each with its own set of parameters • Given these distinct sets of parameters, each head can learn different aspects of the relationships that exist among inputs at the same level of abstraction. • To implement this notion, each head i, in a self-attention layer is provided with its own set of key, query and value matrices: Wi K, Wi Q and Wi V. Multihead Attention"
+    },
+    {
+        "chunk_id": 240,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            14
+        ],
+        "text": "• In multi-head attention, model dimension is still d, key and query embeddings have dimensionality dk, and value embeddings are of dimensionality dv – in the original transformer paper dk = dv = 64, h = 8, and d = 512. • Thus for each head i, we have weight layers: • These weights are multiplied by N input embeddings packed into XRN×d to produce Q, K and V matrices: QRN×dk, KRN×dk and VRN×dv • The output of the multi-head layer with h heads consists of h matrices of shape N×dv. • Another linear projection WORh.dv×d, that reshape it to the original output dimension for each token. • Multiplying the concatenated matrix output by WO yields the self-attention output of shape N×d, suitable to be passed through layers. Multihead Attention"
+    },
+    {
+        "chunk_id": 241,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            15
+        ],
+        "text": "Multihead Attention Natural Language Processing 15 • Each of the multihead self- attention layers is provided with its own set of key, query and value weight matrices. • The outputs from each of the layers are concatenated and then projected to d, thus producing an output of the same size as the input so the attention can be followed by layer norm and feedforward and layers can be stacked."
+    },
+    {
+        "chunk_id": 242,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            16
+        ],
+        "text": "Transformer Blocks Natural Language Processing 16 • Self-attention (multihead attention) layer is at the core of a transformer block. • In addition to the self-attention layer, a transformer block also includes a feedforward layer, residual connections and normalizing layers (layer norm). Feedforward layer contains N position-wise networks, one at each position. • Each is a fully-connected 2-layer network. Residual connections are connections that pass information from a lower layer to a higher layer without going through the intermediate layer; • gives higher level layers direct access to information from lower layers Layer Norm: Forms of normalization that can be used to improve training performance in deep neural networks by keeping the values of a hidden layer in a range that facilitates gradient- based training"
+    },
+    {
+        "chunk_id": 243,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            17
+        ],
+        "text": "The function computed by a transformer block can be expressed as: Transformer Blocks"
+    },
+    {
+        "chunk_id": 244,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            18
+        ],
+        "text": "Input and output dimensions of transformer blocks are matched so they can be stacked. • Each token xi at the input to the block has dimensionality d, and so input X and output H are both of shape [Nd]. • Transformers for large language models stack many of these blocks. – 12 layers are used for T5 or GPT-3-small language models. – 96 layers are used for GPT-3 large, to even more for more recent models. • As embedding vectors pass up through the transformer layers, embedding representation will change and grow, incorporating context. Transformer Blocks Natural Language Processing 18 ... Stacked Transformer Blocks"
+    },
+    {
+        "chunk_id": 245,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            19
+        ],
+        "text": "Input : Given a sequence of N tokens (N is the context length in tokens), the input is the matrix of shape [Nd] which has an embedding for each word in the context. • The initial embeddings are stored in the embedding matrix E, which has a row for each of the |V| tokens in the vocabulary. • Each each word is a row vector of d dimensions, and E has shape [|V|d]. • For a given sequence of N tokens, the input matrix can be created using one-hot vectors for tokens. • Selecting the embedding matrix for the input sequence of token ids W by multiplying a one-hot matrix corresponding to W by the embedding matrix E. Positional Embeddings input: embeddings for token"
+    },
+    {
+        "chunk_id": 246,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            20
+        ],
+        "text": "How does a transformer model the position of each token in the input sequence? • With RNNs, information about the order of the inputs was built into the structure of the model, Not with Transformers Solution: Positional Embeddings • Modify the input embeddings by combining them with positional embeddings specific to each position in an input sequence How do we get them? Start with randomly initialized embeddings corresponding to each possible input position up to some maximum length. • As with word embeddings, these positional embeddings are learned along with other parameters during training. • To produce an input embedding that captures positional information, we just add the word embedding for each input to its corresponding positional embedding – The individual token and position embeddings are both of size [1d], so their sum is also [1d]. This new embedding serves as the input for further processing. Positional Embeddings"
+    },
+    {
+        "chunk_id": 247,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            21
+        ],
+        "text": "• A simple way to model position: add an embedding of the absolute position to the token embedding to produce a new embedding of the same dimensionality. Positional Embeddings Natural Language Processing 21 Positional Embeddings"
+    },
+    {
+        "chunk_id": 248,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            22
+        ],
+        "text": "• The language modeling head is the additional neural circuitry that we add on top of the basic transformer architecture to enable the language modeling. – The job of the language modeling head is to take the output of the final transformer layer from the last token N and use it to predict the upcoming word at position N+1. Language Modeling Head"
+    },
+    {
+        "chunk_id": 249,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            23
+        ],
+        "text": "• Unembedding layer is a linear layer to project from the output hN Lwhich is the output token embedding at position N from the final block L, to a logit vector (a score vector that has a single score for each of the |V| possible words in the vocabulary V. – This linear layer can be learned, but more commonly this matrix is tied to (the transpose of) the embedding matrix E. – weight tying, we use the same weights for two different matrices in the model. – In the learning process, E will be optimized to be good at doing both of these mappings. – The transpose ET is called unembedding layer because it performs a reverse mapping. – A softmax layer turns the logits u into the probabilities y over the vocabulary. Language Modeling Head"
+    },
+    {
+        "chunk_id": 250,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            24
+        ],
+        "text": "A transformer decoder-only model, stacking transformer blocks and mapping from input tokens w1 to wN to a predicted next word wN+1. The input to the first transformer block is represented as X which is the N indexed word embeddings + position embeddings, but the input to all the other layers is the output H from the layer just below the current one. Language Modeling Head a transformer decoder-only model"
+    },
+    {
+        "chunk_id": 251,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            25
+        ],
+        "text": "Large Language Models with Transformers"
+    },
+    {
+        "chunk_id": 252,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            26
+        ],
+        "text": "• Many practical NLP tasks can be cast as word prediction task using transformer-based large language models. – A powerful-enough language model can solve them with a high degree of accuracy. • Many NLP tasks are cases of conditional generation, the task of generating text conditioned on an input piece of text, a prompt. – The fact that transformers have such long contexts (4096 tokens) makes them very powerful for conditional generation, because they can look back so far into the prompting text. Large Language Models with Transformers Natural Language Processing 26 Autoregressive text completion with transformer-based large language models. • A language model is given a text prefix and is asked to generate a possible completion. • The generation process proceeds, the model has direct access to the priming context as well as to all of its own subsequently generated. • This ability to incorporate the entirety of the earlier context and generated outputs at each time step is the key to"
+    },
+    {
+        "chunk_id": 253,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            26
+        ],
+        "text": "to the priming context as well as to all of its own subsequently generated. • This ability to incorporate the entirety of the earlier context and generated outputs at each time step is the key to the power of large language models built from transformers"
+    },
+    {
+        "chunk_id": 254,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            27
+        ],
+        "text": "Sentiment Analysis as language modeling by giving a language model a context like: The sentiment of the sentence “I like Jackie Chan” is: and comparing the conditional probability of the words “positive” and the word “negative” to see which is higher: P( positive | The sentiment of the sentence “I like Jackie Chan” is: ) P( negative | The sentiment of the sentence “I like Jackie Chan” is: ) If the word “positive” is more probable, we say the sentiment of the sentence is positive, otherwise we say the sentiment is negative. Large Language Models with Transformers NLP tasks as word prediction task"
+    },
+    {
+        "chunk_id": 255,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            28
+        ],
+        "text": "Question Answering as word prediction by giving a language model a question and a token like A: suggesting that an answer should come next: Q: Who wrote the book ``The Origin of Species\"? A: If we ask a language model to compute P( w | Q: Who wrote the book ``The Origin of Species\"? A:) and look at which words w have high probabilities, we might expect to see that Charles is very likely, and then if we choose Charles and continue and ask P( w | Q: Who wrote the book ``The Origin of Species\"? A: Charles) we might now see that Darwin is the most probable word, and select it. Large Language Models with Transformers NLP tasks as word prediction task"
+    },
+    {
+        "chunk_id": 256,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            29
+        ],
+        "text": "• Text Summarization takes a long text, such as a full-length article, and produce an effective shorter summary (still a long response) of it. – We can cast summarization as language modeling by giving a large language model a text, and follow the text by a token like tl;dr; – We can then do conditional generation: give the language model this prefix, and then ask it to generate the words, one by one, and take the entire response as a summary. Large Language Models with Transformers NLP tasks as word prediction task Natural Language Processing 29 Summarization with large language models using the tl;dr token and context-based autoregressive generation."
+    },
+    {
+        "chunk_id": 257,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            30
+        ],
+        "text": "• What makes transformers able to succeed at Text Summarization task? – The ability of self-attention to incorporate information from the large context windows. • The model has access to the original article as well as to the newly generated text. • Which words do we generate at each step? – Greedy decoding: always generate the most likely word for a given the context. – At each time step in generation, the output yt is chosen by computing the probability for each possible outputs and then choosing the highest probability word. – A major problem with greedy decoding is that because the words it chooses are extremely predictable, the resulting text is generic and often quite repetitive. – In most tasks, however, we prefer text which has been generated by more sophisticated methods, called sampling methods, that introduce a bit more diversity into the generations. Large Language Models with Transformers NLP tasks as word prediction task - Text Summarization"
+    },
+    {
+        "chunk_id": 258,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            31
+        ],
+        "text": "• The core of the generation process for large language models is the task of choosing the single word to generate next based on the context and based on the probabilities that the model assigns to possible words. • Choosing a word to generate based on the model’s probabilities is called decoding. • Repeatedly choosing the next word conditioned on our previous choices is called autoregressive generation (or casual LM generation). • The most common method for decoding in large language models is sampling. – Sampling from a model’s distribution over words means to choose random words according to their probability assigned by the model. Large Language Models: Generation by Sampling"
+    },
+    {
+        "chunk_id": 259,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            32
+        ],
+        "text": "• Random Sampling generates a sequence of words w1,w2,... until it hits the end of sequence token. – To generate text from a trained transformer language model: at each step we’ll sample words according to their probability conditioned on our previous choices, and we’ll use a transformer language model as the probability model that tells us this probability. – Although random sampling mostly generates sensible, high-probable words, it may also generate low probability rare words: • Even though each rare word is low probability, if you add up all the rare words, they constitute a large enough portion of the distribution, and they can be chosen often enough to result in generating weird sentences. • For this reason, instead of random sampling, we usually use sampling methods that avoid generating the very unlikely words. Large Language Models: Generation by Sampling random sampling"
+    },
+    {
+        "chunk_id": 260,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            33
+        ],
+        "text": "Top-k sampling is a simple generalization of greedy decoding. • Instead of choosing the single most probable word to generate, 1. We first truncate the distribution to the top k most likely words, 2. Renormalize to produce a legitimate probability distribution for top k words, 3. Then randomly sample from within these k words according to their renormalized probabilities. • When k = 1, top-k sampling is identical to greedy decoding. • Setting k to a larger number than 1 leads us to sometimes select a word which is not necessarily the most probable, but is still probable enough, and whose choice results in generating more diverse but still high-enough-quality text. Large Language Models: Generation by Sampling Top-k sampling"
+    },
+    {
+        "chunk_id": 261,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            34
+        ],
+        "text": "• One problem with top-k sampling is that k is fixed, but the shape of the probability distribution over words differs in different contexts. – If we set k=10, sometimes the top 10 words will be very likely and include most of the probability mass, but other times the probability distribution will be flatter and the top 10 words will only include a small part of the probability mass. • An alternative sampling method, called top-p sampling is to keep not the top k words, but the top p percent of the probability mass. – The goal is same: to truncate the distribution to remove the very unlikely words. – But by measuring probability rather than the number of words, the hope is that the measure will be more robust in very different contexts, dynamically increasing and decreasing the pool of word candidates. Large Language Models: Generation by Sampling Top-p sampling"
+    },
+    {
+        "chunk_id": 262,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            35
+        ],
+        "text": "• To train a transformer as a language model, we use self-supervision algorithm – A corpus of text is training dataset and the model predicts next word at each time step t. – A model is called self-supervised because we don’t have to add any special gold labels to the data; the natural sequence of words is its own supervision! – We simply train the model to minimize the error in predicting the true next word in the training sequence, using cross-entropy as the loss function. • The cross-entropy loss measures the difference between a predicted probability distribution and the correct distribution. • At each word position t of the input, the model takes as input the correct sequence of tokens w1:t , and uses them to compute a probability distribution over possible next words so as to compute the model’s loss for the next token wt+1. – Then we move to the next word, we ignore what the model predicted for the next word and instead use the correct sequence of tokens w1:t+1 to estimate the"
+    },
+    {
+        "chunk_id": 263,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            35
+        ],
+        "text": "the model’s loss for the next token wt+1. – Then we move to the next word, we ignore what the model predicted for the next word and instead use the correct sequence of tokens w1:t+1 to estimate the probability of token wt+2. – This idea that we always give the model the correct history sequence to predict the next word is called teacher forcing. Large Language Models: Training Transformers"
+    },
+    {
+        "chunk_id": 264,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            36
+        ],
+        "text": "• During training, probability assigned to the correct word is used to calculate the cross-entropy loss for each item in the sequence. • The loss for a training sequence is the average cross-entropy loss over the entire sequence. • The weights in the network are adjusted to minimize the average CE loss over the training sequence via gradient descent. Large Language Models: Training Transformers Natural Language Processing 36 Training a transformer as a language model"
+    },
+    {
+        "chunk_id": 265,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            37
+        ],
+        "text": "• The key difference between training transformes and training RNNs as language models,: – The calculation of the outputs and the losses at each step is inherently serial in RNNs (given the recurrence in the calculation of the hidden states). – With transformers, each training item can be processed in parallel since the output for each element in the sequence is computed separately. • Large models are generally trained by filling the full context window – For example 2048 or 4096 tokens for GPT3 or GPT4 with text. – If documents are shorter than this, multiple documents are packed into the window with a special end-of-text token between them. Large Language Models: Training Transformers"
+    },
+    {
+        "chunk_id": 266,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            38
+        ],
+        "text": "• Training corpora for large language models are so huge, they are likely to contain many natural examples that can be helpful for NLP tasks. – The GPT3 models, for example, are trained mostly on the web (429 billion tokens), some text from books (67 billion tokens) and Wikipedia (3 billion tokens). • The performance of large language models are mainly determined by 3 factors: – Model size (the number of parameters not counting embeddings), – Dataset size (the amount of training data), and – Amount of computer used for training. • The number of (non-embedding) parameters N can be roughly computed as follows (with d as the input and output dimensionality of the model, dattn as the self-attention layer size, and dff the size of the feedforward layer): – Thus GPT-3, with n=96 layers and dimensionality d=12288, has 1296128822 175 billion parameters. Large Language Models: Training Transformers"
+    },
+    {
+        "chunk_id": 267,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            39
+        ],
+        "text": "• Language models can generate texts that are false, this problem called hallucination. – Language models are trained to generate text that is predictable and coherent, but the training algorithms don’t have any way to enforce that the generated text is correct or true. • A second source of harm is that language models can generate toxic language. – Non-toxic prompts can lead large language models to output hate speech and abuse their users. – Language models can also generate stereotypes and negative attitudes about many demographic groups. • Language models also present privacy issues since they can leak information about their training data. – It is thus possible for an adversary to extract training-data text from a language model such as an individual person’s name, phone number, and address. – This is a problem if large language models are trained on private datasets such as electronic health records. Potential Harms from Language Models"
+    },
+    {
+        "chunk_id": 268,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            40
+        ],
+        "text": "• Transformers are non-recurrent networks based on self-attention. – A self-attention layer maps input sequences to output sequences of the same length, using attention heads that model how the surrounding words are relevant for the current word. • A transformer block consists of a single attention layer followed by a feedforward layer with residual connections and layer normalizations. • Transformer blocks can be stacked to make deeper and more powerful networks. • Language models can be built out of stacks of transformer blocks, with a linear (unembedding layer) and softmax max layer at the top. • Transformer-based language models have a wide context window (as wide as 4096 tokens for current models) allowing them to draw on enormous amounts of context to predict upcoming words. Summary"
+    },
+    {
+        "chunk_id": 269,
+        "source": "lec10-Transformers_LLMs.pdf",
+        "page_numbers": [
+            41
+        ],
+        "text": "• Many NLP tasks (question answering, summarization, sentiment analysis,...) can be cast as tasks of word prediction and hence addressed with large language models. • The choice of which word to generate in large language models is generally done by using a sampling algorithm. • Because of their ability to be used in so many ways, language models also have the potential to cause harms. – Some harms include hallucinations, bias, stereotypes, misinformation and propaganda, and violations of privacy and copyright. Summary"
+    }
+]
