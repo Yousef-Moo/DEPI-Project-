@@ -53,3 +53,59 @@ embeddings = model.encode(
 
 print("\nEmbeddings shape:", embeddings.shape)
 print("First embedding dimensions:", len(embeddings[0]))
+
+
+
+import chromadb
+
+# Create a persistent ChromaDB client
+CHROMA_PATH = PROJECT_ROOT / "chroma_db"
+
+client = chromadb.PersistentClient(path=str(CHROMA_PATH))
+
+print("ChromaDB client created successfully!")
+
+
+
+# Create a collection to store document embeddings
+collection = client.get_or_create_collection(
+    name="nlp_lectures",
+    metadata={"hnsw:space": "cosine"}
+)
+
+print("Collection created successfully!")
+
+
+# Store embeddings and their metadata in ChromaDB
+collection.upsert(
+    ids=[str(chunk["chunk_id"]) for chunk in chunks],
+    embeddings=embeddings.tolist(),
+    documents=texts,
+    metadatas=[
+        {
+            "chunk_id": chunk["chunk_id"],
+            "source": chunk["source"],
+            "page_numbers": ", ".join(
+                str(page) for page in chunk["page_numbers"]
+            )
+        }
+        for chunk in chunks
+    ]
+)
+
+print("All embeddings stored successfully!")
+print("Total stored chunks:", collection.count())
+
+
+
+# Test retrieving stored data
+stored_data = collection.get(
+    ids=["1"],
+    include=["documents", "metadatas"]
+)
+
+print("\nRetrieved document:")
+print(stored_data["documents"][0])
+
+print("\nRetrieved metadata:")
+print(stored_data["metadatas"][0])
