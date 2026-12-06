@@ -3,3 +3,14 @@ __pycache__/
 *.pyc
 # ChromaDB local database
 chroma_db/
+# Secrets
+.env
+.streamlit/secrets.toml
+
+.env
+__pycache__/
+*.pyc
+
+.env
+__pycache__/
+*.pyc

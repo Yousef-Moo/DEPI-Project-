@@ -13,6 +13,10 @@ TOP_K = 5
 with open(EVALUATION_FILE, "r", encoding="utf-8") as file:
     evaluation_data = json.load(file)
 
+# Unanswerable questions (is_answerable == false) have no relevant chunks, so they are
+# excluded from retrieval metrics. Older entries without the flag count as answerable.
+evaluation_data = [item for item in evaluation_data if item.get("is_answerable", True)]
+
 precision_scores = []
 recall_scores = []
 correct_retrievals = 0

@@ -1,0 +1,26 @@
+id,question,relevant_chunk_ids,retrieved_chunk_ids,matched_chunk_ids,first_relevant_rank,hit,recall,precision,rr,top1_similarity
+q01,What is Natural Language Processing (NLP)?,['2'],"['2', '3', '1', '15', '31']",['2'],1.0,1.0,1.0,0.2,1.0,0.8626
+q02,What is the primary concern of the NLP field?,['2'],"['17', '4', '2', '3', '11']",['2'],3.0,1.0,1.0,0.2,0.3333333333333333,0.5371
+q03,What is a secondary concern of NLP?,['2'],"['17', '4', '3', '15', '2']",['2'],5.0,1.0,1.0,0.2,0.2,0.5208
+q04,What are the two main forms of natural language input or output in an NLP system?,['3'],"['3', '2', '31', '17', '1']",['3'],1.0,1.0,1.0,0.2,1.0,0.6781
+q05,What types of linguistic knowledge are needed to process written text?,['3'],"['3', '15', '16', '24', '4']",['3'],1.0,1.0,1.0,0.2,1.0,0.6676
+q06,What additional challenges arise when processing spoken language?,['3'],"['14', '15', '3', '5', '4']",['3'],3.0,1.0,1.0,0.2,0.3333333333333333,0.6095
+q07,What makes an application an NLP task?,['4'],"['4', '2', '15', '3', '6']",['4'],1.0,1.0,1.0,0.2,1.0,0.7317
+q08,Why is word counting considered an NLP application?,['4'],"['4', '2', '98', '145', '183']",['4'],1.0,1.0,1.0,0.2,1.0,0.6698
+q09,Name four major NLP tasks mentioned in the lecture.,['4'],"['4', '6', '8', '1', '7']",['4'],1.0,1.0,1.0,0.2,1.0,0.6125
+q10,What is a conversational agent?,['5'],"['5', '4', '14', '231', '25']",['5'],1.0,1.0,1.0,0.2,1.0,0.5792
+q11,What are regular expressions used for in NLP?,['37'],"['38', '36', '47', '37', '45']",['37'],4.0,1.0,1.0,0.2,0.25,0.7317
+q12,What is text normalization?,"['37', '54', '59']","['53', '54', '59', '35', '67']","['54', '59']",2.0,1.0,0.6666666666666666,0.4,0.5,0.8214
+q13,What is tokenization?,"['37', '58', '59']","['58', '59', '71', '73', '72']","['58', '59']",1.0,1.0,0.6666666666666666,0.4,1.0,0.6743
+q14,What is the difference between lemmatization and stemming?,['69'],"['68', '69', '56', '37', '149']",['69'],2.0,1.0,1.0,0.2,0.5,0.6696
+q15,What is subword tokenization?,['72'],"['71', '72', '73', '76', '35']",['72'],2.0,1.0,1.0,0.2,0.5,0.7923
+q16,What is a language model?,['97'],"['96', '97', '251', '248', '100']",['97'],2.0,1.0,1.0,0.2,0.5,0.65
+q17,What is an n-gram?,['99'],"['99', '88', '107', '110', '141']",['99'],1.0,1.0,1.0,0.2,1.0,0.5783
+q18,What is the Markov assumption in language models?,['108'],"['108', '100', '97', '145', '98']",['108'],1.0,1.0,1.0,0.2,1.0,0.6768
+q19,What is hallucination in large language models?,['267'],"['227', '258', '251', '253', '269']",[],,0.0,0.0,0.0,0.0,0.5546
+q20,"What are transformers, and what mechanism do they use?","['230', '268']","['230', '243', '231', '250', '228']",['230'],1.0,1.0,0.5,0.2,1.0,0.49
+q21,What is an embedding in NLP?,['166'],"['166', '218', '167', '220', '221']",['166'],1.0,1.0,1.0,0.2,1.0,0.703
+q22,What is vector semantics?,['165'],"['161', '169', '165', '194', '166']",['165'],3.0,1.0,1.0,0.2,0.3333333333333333,0.9042
+q23,How does cosine similarity measure the similarity between two word vectors?,['179'],"['177', '181', '178', '187', '179']",['179'],5.0,1.0,1.0,0.2,0.2,0.8208
+q24,What is the main idea behind Word2vec?,['198'],"['194', '146', '198', '168', '197']",['198'],3.0,1.0,1.0,0.2,0.3333333333333333,0.667
+q25,How does the Skip-gram model learn word embeddings?,['199'],"['206', '199', '205', '214', '215']",['199'],2.0,1.0,1.0,0.2,0.5,0.8252
